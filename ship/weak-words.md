@@ -50,16 +50,16 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D031](month-02/day-031.md) | **sitzen** | sitzt | saß | **hat/ist gesessen** | to sit; fit (clothing) (to sit) |
 | [D035](month-02/day-035.md) | **stehen** | steht | stand | **hat/ist gestanden** | to stand; be located (to stand) |
 | [D037](month-02/day-037.md) | **kommen** | kommt | kam | **ist gekommen** | to come |
-| [D041](month-02/day-041.md) | **eilen** | eilt | eilte | **hat/ist geeilt** | — |
+| [D041](month-02/day-041.md) | **eilen** | eilt | eilte | **hat/ist geeilt** | to be urgent |
 | [D044](month-02/day-044.md) | **einsteigen** | steigt ein | stieg ein | **ist eingestiegen** | to get in / board |
 | [D044](month-02/day-044.md) | **laufen** | läuft | lief | **ist gelaufen** | to run; walk; function (to run / walk) |
 | [D044](month-02/day-044.md) | **schwimmen** | schwimmt | schwamm | **ist geschwommen** | to swim; float (to swim) |
-| [D045](month-02/day-045.md) | **eintreten** | tritt ein | trat ein | **ist eingetreten** | — |
-| [D046](month-02/day-046.md) | **abbiegen** | biegt ab | bog ab | **ist abgebogen** | — |
-| [D053](month-02/day-053.md) | **entstehen** | entsteht | entstand | **ist entstanden** | — |
+| [D045](month-02/day-045.md) | **eintreten** | tritt ein | trat ein | **ist eingetreten** | allegiance (to sb./sth.) |
+| [D046](month-02/day-046.md) | **abbiegen** | biegt ab | bog ab | **ist abgebogen** | turning; turning-off; turn-off |
+| [D053](month-02/day-053.md) | **entstehen** | entsteht | entstand | **ist entstanden** | accrual |
 | [D053](month-02/day-053.md) | **passieren** | passiert | passierte | **ist passiert** | to happen, take place; pass* |
-| [D055](month-02/day-055.md) | **verreisen** | verreist | verreiste | **ist verreist** | — |
-| [D059](month-02/day-059.md) | **verschwinden** | verschwindet | verschwand | **ist verschwunden** | — |
+| [D055](month-02/day-055.md) | **verreisen** | verreist | verreiste | **ist verreist** | to go away; to go to |
+| [D059](month-02/day-059.md) | **verschwinden** | verschwindet | verschwand | **ist verschwunden** | dying-out; extinction; disappearance (evolutionary biology) |
 | [D060](month-02/day-060.md) | **spazieren** | spaziert | spazierte | **ist spaziert** | to walk, stroll |
 | [D061](month-03/day-061.md) | **dringen** | dringt | drang | **ist gedrungen** | to urge; press forward; rush; pierce; penetrate |
 | [D066](month-03/day-066.md) | **entkommen** | entkommt | entkam | **ist entkommen** | to escape, get away |
@@ -69,7 +69,7 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D072](month-03/day-072.md) | **sprießen** | sprießt | spross | **ist gesprossen** | to sprout, bud |
 | [D074](month-03/day-074.md) | **vorkommen** | kommt vor | kam vor | **ist vorgekommen** | to occur; seem; come forth |
 | [D075](month-03/day-075.md) | **erschrecken** | erschrickt | erschrak | **ist erschrocken/ jdn. erschrecken, erschreckt, erschreckte, hat erschreckt** | to be startled/frightened |
-| [D077](month-03/day-077.md) | **auffallen** | fällt auf | fiel auf | **ist aufgefallen** | — |
+| [D077](month-03/day-077.md) | **auffallen** | fällt auf | fiel auf | **ist aufgefallen** | attention (for sth.); notice (of sth.); remark [formal]; heed [formal]; heeding [formal] |
 | [D077](month-03/day-077.md) | **wachsen** | wächst | wuchs | **ist gewachsen** | to grow |
 | [D078](month-03/day-078.md) | **verkommen** | verkommt | verkam | **ist verkommen** | to decay, go bad |
 | [D080](month-03/day-080.md) | **fallen** | fällt | fiel | **ist gefallen** | to fall |
@@ -77,28 +77,28 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D082](month-03/day-082.md) | **gedeihen** | gedeiht | gedieh | **ist gediehen** | to thrive, prosper |
 | [D083](month-03/day-083.md) | **geliebt werden** | wird geliebt | wurde geliebt | **ist geliebt worden** | to be loved |
 | [D085](month-03/day-085.md) | **genesen** | genest | genas | **ist genesen** | to recover, convalesce |
-| [D087](month-03/day-087.md) | **feststehen** | steht fest | stand fest | **ist festgestanden** | — |
+| [D087](month-03/day-087.md) | **feststehen** | steht fest | stand fest | **ist festgestanden** | to be definite; to have been confirmed |
 | [D087](month-03/day-087.md) | **geraten** | gerät | geriet | **ist geraten** | to get into, fall into or upon; turn out, prosper |
 | [D088](month-03/day-088.md) | **geschehen*** | geschieht | geschah | **ist geschehen** | to happen; to take place; to come to pass |
-| [D089](month-03/day-089.md) | **auftreten** | tritt auf | trat auf | **ist aufgetreten** | — |
-| [D090](month-03/day-090.md) | **aufwachen** | wacht auf | wachte auf | **ist aufgewacht** | — |
+| [D089](month-03/day-089.md) | **auftreten** | tritt auf | trat auf | **ist aufgetreten** | the emergence (of sth.) |
+| [D090](month-03/day-090.md) | **aufwachen** | wacht auf | wachte auf | **ist aufgewacht** | to wise up |
 | [D090](month-03/day-090.md) | **fliehen** | flieht | floh | **ist geflohen** | to flee, shun, avoid |
 | [D091](month-04/day-091.md) | **fließen** | fließt | floss | **ist geflossen** | to flow |
-| [D092](month-04/day-092.md) | **ausfallen** | fällt aus | fiel aus | **ist ausgefallen** | — |
+| [D092](month-04/day-092.md) | **ausfallen** | fällt aus | fiel aus | **ist ausgefallen** | to fall out |
 | [D092](month-04/day-092.md) | **folgen** | folgt | folgte | **ist gefolgt** | to follow |
-| [D094](month-04/day-094.md) | **ausgehen** | geht aus | ging aus | **ist ausgegangen** | — |
+| [D094](month-04/day-094.md) | **ausgehen** | geht aus | ging aus | **ist ausgegangen** | to assume |
 | [D095](month-04/day-095.md) | **weichen** | weicht | wich | **ist gewichen** | to yield, give way |
 | [D099](month-04/day-099.md) | **ziehen** | zieht | zog | **hat/ist gezogen** | to pull, draw; go, move* |
 | [D100](month-04/day-100.md) | **sinken** | sinkt | sank | **ist gesunken** | to sink |
-| [D101](month-04/day-101.md) | **zugehen** | geht zu | ging zu | **ist zugegangen** | — |
-| [D104](month-04/day-104.md) | **geboren werden** | wird geboren | wurde geboren | **ist geboren worden** | — |
-| [D104](month-04/day-104.md) | **spazieren gehen** | geht spazieren | ging spazieren | **ist spazieren gegangen** | — |
+| [D101](month-04/day-101.md) | **zugehen** | geht zu | ging zu | **ist zugegangen** | to close; to shut (door etc.) |
+| [D104](month-04/day-104.md) | **geboren werden** | wird geboren | wurde geboren | **ist geboren worden** | aborning [Am.] |
+| [D104](month-04/day-104.md) | **spazieren gehen** | geht spazieren | ging spazieren | **ist spazieren gegangen** | to stroll; to troll [Br.]; to dawdle; to loiter; to amble; to mosey; to potter [Br.]; to putter [Am.] to a place /... |
 | [D105](month-04/day-105.md) | **springen** | springt | sprang | **ist gesprungen** | to jump, leap, spring; explode |
-| [D105](month-04/day-105.md) | **zurechtkommen** | kommt zurecht | kam zurecht | **ist zurechtgekommen** | — |
-| [D106](month-04/day-106.md) | **gelingen** | gelingt | gelang | **ist gelungen** | — |
+| [D105](month-04/day-105.md) | **zurechtkommen** | kommt zurecht | kam zurecht | **ist zurechtgekommen** | to get along with sb.; to get on with sb. [Br.] |
+| [D106](month-04/day-106.md) | **gelingen** | gelingt | gelang | **ist gelungen** | to succeed; to be successful (of a thing) |
 | [D107](month-04/day-107.md) | **auskommen** | kommt aus | kam aus | **ist ausgekommen** | to come out; have enough of, make do; get along with |
-| [D109](month-04/day-109.md) | **starten** | startet | startete | **ist gestartet** | — |
-| [D111](month-04/day-111.md) | **geschehen** | geschieht | geschah | **ist geschehen** | — |
+| [D109](month-04/day-109.md) | **starten** | startet | startete | **ist gestartet** | launching |
+| [D111](month-04/day-111.md) | **geschehen** | geschieht | geschah | **ist geschehen** | events |
 | [D111](month-04/day-111.md) | **kriechen** | kriecht | kroch | **ist gekrochen** | to creep, crawl |
 | [D112](month-04/day-112.md) | **begegnen** | begegnet | begegnete | **ist begegnet** | to meet |
 | [D115](month-04/day-115.md) | **steigen** | steigt | stieg | **ist gestiegen** | to climb; increase; rise |
@@ -107,11 +107,11 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D134](month-05/day-134.md) | **treten** | tritt | trat | **hat/ist getreten** | to step; go; kick |
 | [D134](month-05/day-134.md) | **quellen** | quillt | quoll | **ist gequollen** | to gush, spring from |
 | [D135](month-05/day-135.md) | **trocknen** | trocknet | trocknete | **hat/ist getrocknet** | to dry |
-| [D139](month-05/day-139.md) | **klettern** | klettert | kletterte | **ist geklettert** | — |
+| [D139](month-05/day-139.md) | **klettern** | klettert | kletterte | **ist geklettert** | climbing (sport, security operations, maintenance work, caving) |
 | [D143](month-05/day-143.md) | **rinnen** | rinnt | rann | **ist geronnen** | to run (of liquids); flow; drip |
-| [D149](month-05/day-149.md) | **umgehen** | geht um | ging um | **ist umgegangen** | — |
+| [D149](month-05/day-149.md) | **umgehen** | geht um | ging um | **ist umgegangen** | to be rife (of a negative phenomenon) |
 | [D149](month-05/day-149.md) | **bersten** | birst | barst | **ist geborsten** | to burst |
-| [D150](month-05/day-150.md) | **umsteigen** | steigt um | stieg um | **ist umgestiegen** | — |
+| [D150](month-05/day-150.md) | **umsteigen** | steigt um | stieg um | **ist umgestiegen** | to change trains/buses |
 
 *Showing first 80 of 92 `sein`-auxiliary verbs — all 92 are tagged `aux:sein` in `data/vocabulary_master.json`.*
 
@@ -130,7 +130,7 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D007](month-01/day-007.md) | **ankommen** | kommt an | kam an | ist angekommen | to arrive; succeed; matter (to arrive) |
 | [D008](month-01/day-008.md) | **anmelden** | meldet an | meldete an | hat angemeldet | to register |
 | [D009](month-01/day-009.md) | **anrufen** | ruft an | rief an | hat angerufen | to call |
-| [D011](month-01/day-011.md) | **anzeigen** | zeigt an | zeigte an | hat angezeigt | — |
+| [D011](month-01/day-011.md) | **anzeigen** | zeigt an | zeigte an | hat angezeigt | advertisement /advt./; ad [coll.]; advert [Br.] [coll.] |
 | [D011](month-01/day-011.md) | **fernsehen** | sieht fern | sah fern | hat ferngesehen | to watch TV |
 | [D012](month-01/day-012.md) | **anziehen** | zieht an | zog an | hat angezogen | to get dressed (to put on / dress) |
 | [D012](month-01/day-012.md) | **vorstellen** | stellt vor | stellte vor | hat vorgestellt | to set in front of; introduce (to introduce / imagine) |
@@ -140,65 +140,65 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D017](month-01/day-017.md) | **ausmachen** | macht aus | machte aus | hat ausgemacht | to turn off |
 | [D018](month-01/day-018.md) | **aussehen** | sieht aus | sah aus | hat ausgesehen | to look / appear |
 | [D019](month-01/day-019.md) | **ausziehen** | zieht aus | zog aus | hat/ist ausgezogen | to get undressed (to take off / undress) |
-| [D022](month-01/day-022.md) | **zusammenfassen** | fasst zusammen | fasste zusammen | hat zusammengefasst | — |
+| [D022](month-01/day-022.md) | **zusammenfassen** | fasst zusammen | fasste zusammen | hat zusammengefasst | aggregation (the collecting of parts into a larger whole or the result thereof) |
 | [D023](month-01/day-023.md) | **zu sein** | ist zu | war zu | ist zu gewesen | to be closed |
 | [D028](month-01/day-028.md) | **wiederholen** | holt wieder | holte wieder | hat wiedergeholt | to bring/fetch back |
 | [D039](month-02/day-039.md) | **kennenlernen** | lernt kennen | lernte kennen | hat kennengelernt | haben. Aber sie wollte sich nicht zu erkennen geben. He met Lulu in Paris first. He thought he recognized her in Amsterdam. But she didn’t want to disclose herself. Duden rules now permit kennen lernen for the infinitive and kennen  gelernt for the past participle.  Nevertheless, they still prefer the forms kennenlernen and kennengelernt as printed above. kennenlernen to get to know; meet; become acquainted with (to get to know) |
 | [D042](month-02/day-042.md) | **einkaufen** | kauft ein | kaufte ein | hat eingekauft | to shop, buy (to shop) |
 | [D043](month-02/day-043.md) | **einladen** | lädt ein | lud ein | hat eingeladen | to invite |
 | [D044](month-02/day-044.md) | **einsteigen** | steigt ein | stieg ein | ist eingestiegen | to get in / board |
-| [D045](month-02/day-045.md) | **eintreten** | tritt ein | trat ein | ist eingetreten | — |
-| [D046](month-02/day-046.md) | **abbiegen** | biegt ab | bog ab | ist abgebogen | — |
-| [D047](month-02/day-047.md) | **abhängen** | hängt ab | hing ab | hat abgehangen (von) | — |
-| [D048](month-02/day-048.md) | **abheben** | hebt ab | hob ab | hat abgehoben | — |
-| [D049](month-02/day-049.md) | **abschreiben** | schreibt ab | schrieb ab | hat abgeschrieben | — |
-| [D050](month-02/day-050.md) | **ablehnen** | lehnt ab | lehnte ab | hat abgelehnt | — |
-| [D051](month-02/day-051.md) | **abmachen** | macht ab | machte ab | hat abgemacht | — |
-| [D052](month-02/day-052.md) | **abnehmen** | nimmt ab | nahm ab | hat abgenommen | — |
-| [D054](month-02/day-054.md) | **absagen** | sagt ab | sagte ab | hat abgesagt | — |
-| [D055](month-02/day-055.md) | **abstimmen** | stimmt ab | stimmte ab | hat abgestimmt | — |
-| [D056](month-02/day-056.md) | **abwaschen** | wäscht ab | wusch ab | hat abgewaschen | — |
-| [D062](month-03/day-062.md) | **anerkennen** | erkennt an | erkannte an | hat anerkannt | — |
-| [D063](month-03/day-063.md) | **angeben** | gibt an | gab an | hat angegeben | — |
-| [D064](month-03/day-064.md) | **anhaben** | hat an | hatte an | hat angehabt | — |
-| [D065](month-03/day-065.md) | **ankündigen** | kündigt an | kündigte an | hat angekündigt | — |
+| [D045](month-02/day-045.md) | **eintreten** | tritt ein | trat ein | ist eingetreten | allegiance (to sb./sth.) |
+| [D046](month-02/day-046.md) | **abbiegen** | biegt ab | bog ab | ist abgebogen | turning; turning-off; turn-off |
+| [D047](month-02/day-047.md) | **abhängen** | hängt ab | hing ab | hat abgehangen (von) | to take down |
+| [D048](month-02/day-048.md) | **abheben** | hebt ab | hob ab | hat abgehoben | loss of adhesion |
+| [D049](month-02/day-049.md) | **abschreiben** | schreibt ab | schrieb ab | hat abgeschrieben | to transcribe sth. |
+| [D050](month-02/day-050.md) | **ablehnen** | lehnt ab | lehnte ab | hat abgelehnt | to dismiss (sth.); to be dismissive (of sth.) |
+| [D051](month-02/day-051.md) | **abmachen** | macht ab | machte ab | hat abgemacht | to untack |
+| [D052](month-02/day-052.md) | **abnehmen** | nimmt ab | nahm ab | hat abgenommen | dieting |
+| [D054](month-02/day-054.md) | **absagen** | sagt ab | sagte ab | hat abgesagt | refusal; declination |
+| [D055](month-02/day-055.md) | **abstimmen** | stimmt ab | stimmte ab | hat abgestimmt | voting |
+| [D056](month-02/day-056.md) | **abwaschen** | wäscht ab | wusch ab | hat abgewaschen | washing-out |
+| [D062](month-03/day-062.md) | **anerkennen** | erkennt an | erkannte an | hat anerkannt | to honour [Br.]; to honor [Am.] |
+| [D063](month-03/day-063.md) | **angeben** | gibt an | gab an | hat angegeben | to show off |
+| [D064](month-03/day-064.md) | **anhaben** | hat an | hatte an | hat angehabt | to wear sth. {wore; worn}; to have on  sth. (clothing) |
+| [D065](month-03/day-065.md) | **ankündigen** | kündigt an | kündigte an | hat angekündigt | notice (of sth.) |
 | [D065](month-03/day-065.md) | **umstellen** | stellt um | stellte um | hat umgestellt | to shift; transpose; change over |
-| [D066](month-03/day-066.md) | **annehmen** | nimmt an | nahm an | hat angenommen | — |
-| [D067](month-03/day-067.md) | **anschaffen** | schafft an | schaffte an | hat angeschafft | — |
-| [D068](month-03/day-068.md) | **anschließen** | schließt an | schloss an | hat angeschlossen | — |
-| [D069](month-03/day-069.md) | **anschnallen** | schnallt an | schnallte an | hat angeschnallt | — |
-| [D070](month-03/day-070.md) | **ansehen** | sieht an | sah an | hat angesehen | — |
-| [D071](month-03/day-071.md) | **ansprechen** | spricht an | sprach an | hat angesprochen | — |
-| [D072](month-03/day-072.md) | **anstellen** | stellt an | stellte an | hat angestellt | — |
-| [D073](month-03/day-073.md) | **anstrengen** | strengt sich an | strengte sich an | hat sich angestrengt | — |
-| [D073](month-03/day-073.md) | **vorhaben** | hat vor | hatte vor | hat vorgehabt | — |
-| [D074](month-03/day-074.md) | **anwenden** | wendet an | wandte an | hat angewandt/angewendet | — |
+| [D066](month-03/day-066.md) | **annehmen** | nimmt an | nahm an | hat angenommen | to assume |
+| [D067](month-03/day-067.md) | **anschaffen** | schafft an | schaffte an | hat angeschafft | to acquire; to obtain |
+| [D068](month-03/day-068.md) | **anschließen** | schließt an | schloss an | hat angeschlossen | to connect (to) |
+| [D069](month-03/day-069.md) | **anschnallen** | schnallt an | schnallte an | hat angeschnallt | to strap in  sb./sth.; to buckle in  sb./sth.; to strap sb./st; to strap up  sb./sth. [Br.] |
+| [D070](month-03/day-070.md) | **ansehen** | sieht an | sah an | hat angesehen | good reputation |
+| [D071](month-03/day-071.md) | **ansprechen** | spricht an | sprach an | hat angesprochen | reaction; response |
+| [D072](month-03/day-072.md) | **anstellen** | stellt an | stellte an | hat angestellt | to turn on  sth. (alarm, music etc.) |
+| [D073](month-03/day-073.md) | **anstrengen** | strengt sich an | strengte sich an | hat sich angestrengt | to strain |
+| [D073](month-03/day-073.md) | **vorhaben** | hat vor | hatte vor | hat vorgehabt | intention |
+| [D074](month-03/day-074.md) | **anwenden** | wendet an | wandte an | hat angewandt/angewendet | application; exertion (of sth.) |
 | [D074](month-03/day-074.md) | **vorkommen** | kommt vor | kam vor | ist vorgekommen | to occur; seem; come forth |
-| [D075](month-03/day-075.md) | **vorlesen** | liest vor | las vor | hat vorgelesen | — |
-| [D077](month-03/day-077.md) | **auffallen** | fällt auf | fiel auf | ist aufgefallen | — |
-| [D077](month-03/day-077.md) | **vorbereiten** | bereitet vor | bereitete vor | hat vorbereitet | — |
-| [D078](month-03/day-078.md) | **auffordern** | fordert auf | forderte auf | hat aufgefordert | — |
-| [D079](month-03/day-079.md) | **aufführen** | führt auf | führte auf | hat aufgeführt | — |
-| [D080](month-03/day-080.md) | **aufgeben** | gibt auf | gab auf | hat aufgegeben | — |
-| [D080](month-03/day-080.md) | **scheiden lassen** | lässt sich scheiden | ließ sich scheiden | hat sich scheiden lassen | — |
+| [D075](month-03/day-075.md) | **vorlesen** | liest vor | las vor | hat vorgelesen | to read aloud |
+| [D077](month-03/day-077.md) | **auffallen** | fällt auf | fiel auf | ist aufgefallen | attention (for sth.); notice (of sth.); remark [formal]; heed [formal]; heeding [formal] |
+| [D077](month-03/day-077.md) | **vorbereiten** | bereitet vor | bereitete vor | hat vorbereitet | to prep (short form of prepare) [slang] |
+| [D078](month-03/day-078.md) | **auffordern** | fordert auf | forderte auf | hat aufgefordert | to instruct sb. to do sth. |
+| [D079](month-03/day-079.md) | **aufführen** | führt auf | führte auf | hat aufgeführt | to stage sth.; to put sth. on stage |
+| [D080](month-03/day-080.md) | **aufgeben** | gibt auf | gab auf | hat aufgegeben | dispatch; despatch; dispatchment |
+| [D080](month-03/day-080.md) | **scheiden lassen** | lässt sich scheiden | ließ sich scheiden | hat sich scheiden lassen | scabbard; sheath (for bladed weapons) |
 | [D081](month-03/day-081.md) | **aufhalten** | hält auf | hielt auf | hat aufgehalten | to stop, delay, arrest |
-| [D081](month-03/day-081.md) | **vorschlagen** | schlägt vor | schlug vor | hat vorgeschlagen | — |
-| [D082](month-03/day-082.md) | **aufheben** | hebt auf | hob auf | hat aufgehoben | — |
-| [D082](month-03/day-082.md) | **wehtun** | tut weh | tat weh | hat wehgetan | — |
-| [D083](month-03/day-083.md) | **aufladen** | lädt auf | lud auf | hat aufgeladen | — |
+| [D081](month-03/day-081.md) | **vorschlagen** | schlägt vor | schlug vor | hat vorgeschlagen | to grant sb. sth.; to allow sb. sth. |
+| [D082](month-03/day-082.md) | **aufheben** | hebt auf | hob auf | hat aufgehoben | setting |
+| [D082](month-03/day-082.md) | **wehtun** | tut weh | tat weh | hat wehgetan | to hurt {hurt; hurt} |
+| [D083](month-03/day-083.md) | **aufladen** | lädt auf | lud auf | hat aufgeladen | loading (on/onto a means of transport) |
 | [D083](month-03/day-083.md) | **geliebt werden** | wird geliebt | wurde geliebt | ist geliebt worden | to be loved |
-| [D084](month-03/day-084.md) | **auflösen** | löst auf | löste auf | hat aufgelöst | — |
-| [D084](month-03/day-084.md) | **festhalten** | hält fest | hielt fest | hat festgehalten | — |
-| [D085](month-03/day-085.md) | **aufnehmen** | nimmt auf | nahm auf | hat aufgenommen | — |
-| [D085](month-03/day-085.md) | **festlegen** | legt fest | legte fest | hat festgelegt | — |
-| [D086](month-03/day-086.md) | **aufpassen** | passt auf | passte auf | hat aufgepasst | — |
-| [D086](month-03/day-086.md) | **festsetzen** | setzt fest | setzte fest | hat festgesetzt | — |
-| [D087](month-03/day-087.md) | **aufräumen** | räumt auf | räumte auf | hat aufgeräumt | — |
-| [D087](month-03/day-087.md) | **feststehen** | steht fest | stand fest | ist festgestanden | — |
-| [D088](month-03/day-088.md) | **aufregen** | regt auf | regte auf | hat aufgeregt | — |
+| [D084](month-03/day-084.md) | **auflösen** | löst auf | löste auf | hat aufgelöst | dissolution |
+| [D084](month-03/day-084.md) | **festhalten** | hält fest | hielt fest | hat festgehalten | arrest (of sth.) |
+| [D085](month-03/day-085.md) | **aufnehmen** | nimmt auf | nahm auf | hat aufgenommen | recording (process) (audio, photo, video) |
+| [D085](month-03/day-085.md) | **festlegen** | legt fest | legte fest | hat festgelegt | venue |
+| [D086](month-03/day-086.md) | **aufpassen** | passt auf | passte auf | hat aufgepasst | to pay attention to sth. |
+| [D086](month-03/day-086.md) | **festsetzen** | setzt fest | setzte fest | hat festgesetzt | to detain sb.; to take sb. in custody |
+| [D087](month-03/day-087.md) | **aufräumen** | räumt auf | räumte auf | hat aufgeräumt | to tidy up |
+| [D087](month-03/day-087.md) | **feststehen** | steht fest | stand fest | ist festgestanden | to be definite; to have been confirmed |
+| [D088](month-03/day-088.md) | **aufregen** | regt auf | regte auf | hat aufgeregt | to chafe [fig.] |
 | [D088](month-03/day-088.md) | **feststellen** | stellt fest | stellte fest | hat festgestellt | to ascertain, establish |
 | [D088](month-03/day-088.md) | **aufmachen** | macht auf | machte auf | hat aufgemacht | to open; present, feature |
-| [D089](month-03/day-089.md) | **auftreten** | tritt auf | trat auf | ist aufgetreten | — |
+| [D089](month-03/day-089.md) | **auftreten** | tritt auf | trat auf | ist aufgetreten | the emergence (of sth.) |
 
 *Showing first 80 of 135 separable verbs — all 135 are tagged `separable: true` in `data/vocabulary_master.json`.*
 
@@ -219,15 +219,15 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D051](month-02/day-051.md) | **sich entschließen** | entschließt sich | hat sich entschlossen | — |
 | [D056](month-02/day-056.md) | **sich ereignen** | ereignet sich | hat sich ereignet | — |
 | [D059](month-02/day-059.md) | **sich amüsieren** | amüsiert sich | hat sich amüsiert | — |
-| [D060](month-02/day-060.md) | **versichern** | versichert | hat versichert | — |
-| [D061](month-03/day-061.md) | **(sich) rasieren** | rasiert | hat rasiert | — |
+| [D060](month-02/day-060.md) | **versichern** | versichert | hat versichert | to insure; assure |
+| [D061](month-03/day-061.md) | **(sich) rasieren** | rasiert | hat rasiert | to shave {shaved; shaved, shaven} |
 | [D064](month-03/day-064.md) | **sich erholen** | erholt sich | hat sich erholt | — |
 | [D066](month-03/day-066.md) | **sich erkälten** | erkältet sich | hat sich erkältet | to catch a cold |
-| [D067](month-03/day-067.md) | **(sich) verstecken** | versteckt | hat versteckt | — |
+| [D067](month-03/day-067.md) | **(sich) verstecken** | versteckt | hat versteckt | hiding |
 | [D068](month-03/day-068.md) | **sich erkundigen** | erkundigt sich | hat sich erkundigt | — |
 | [D073](month-03/day-073.md) | **sich anstrengen** | strengt sich an | hat sich angestrengt | — |
-| [D075](month-03/day-075.md) | **(sich) ärgern** | ärgert | hat geärgert | — |
-| [D077](month-03/day-077.md) | **(sich) vorbereiten** | bereitet vor | hat vorbereitet | — |
+| [D075](month-03/day-075.md) | **(sich) ärgern** | ärgert | hat geärgert | to spite |
+| [D077](month-03/day-077.md) | **(sich) vorbereiten** | bereitet vor | hat vorbereitet | to prep (short form of prepare) [slang] |
 | [D077](month-03/day-077.md) | **sich freuen*** | freut sich | hat sich gefreut | to be glad or pleased, rejoice |
 | [D080](month-03/day-080.md) | **sich scheiden lassen** | lässt sich scheiden | hat sich scheiden lassen | — |
 | [D083](month-03/day-083.md) | **sich weigern** | weigert sich | hat sich geweigert | — |
@@ -236,9 +236,9 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D092](month-04/day-092.md) | **sich wundern** | wundert sich | hat sich gewundert | — |
 | [D093](month-04/day-093.md) | **(sich) wünschen** | wünscht | hat gewünscht | to wish; desire |
 | [D095](month-04/day-095.md) | **(sich) setzen** | setzt | hat gesetzt | to sit down |
-| [D096](month-04/day-096.md) | **sichern** | sichert | hat gesichert | — |
-| [D097](month-04/day-097.md) | **(sich) ausruhen** | ruht aus | hat ausgeruht | — |
-| [D098](month-04/day-098.md) | **(sich) siezen** | siezt | hat gesiezt | — |
+| [D096](month-04/day-096.md) | **sichern** | sichert | hat gesichert | protection (setting equipment for safety) (climbing) |
+| [D097](month-04/day-097.md) | **(sich) ausruhen** | ruht aus | hat ausgeruht | rest; repose [formal] |
+| [D098](month-04/day-098.md) | **(sich) siezen** | siezt | hat gesiezt | to address someone as “Sie” |
 | [D101](month-04/day-101.md) | **(sich) fürchten** | fürchtet | hat gefürchtet | to fear |
 | [D107](month-04/day-107.md) | **sich bedanken** | bedankt | hat bedankt | — |
 | [D109](month-04/day-109.md) | **sich beeilen** | beeilt sich | hat sich beeilt | to hurry |
@@ -248,28 +248,28 @@ These four grammar categories cause the majority of B1 errors. Sample 10–15 it
 | [D123](month-05/day-123.md) | **(sich) streiten** | streitet | hat gestritten | to quarrel, dispute |
 | [D124](month-05/day-124.md) | **sich bemühen** | bemüht | hat bemüht | — |
 | [D133](month-05/day-133.md) | **sich irren** | irrt sich | hat sich geirrt | — |
-| [D133](month-05/day-133.md) | **(sich) trennen** | trennt | hat getrennt | — |
+| [D133](month-05/day-133.md) | **(sich) trennen** | trennt | hat getrennt | disconnection; disengagement (of a mechanical linkage) |
 | [D135](month-05/day-135.md) | **sich beschweren** | beschwert sich | hat sich beschwert | — |
 | [D142](month-05/day-142.md) | **sich beteiligen** | beteiligt sich | hat sich beteiligt | — |
 | [D146](month-05/day-146.md) | **sich konzentrieren** | konzentriert sich | hat sich konzentriert | — |
-| [D146](month-05/day-146.md) | **(sich) überzeugen** | überzeugt | hat überzeugt die Überzeugung, -en | — |
+| [D146](month-05/day-146.md) | **(sich) überzeugen** | überzeugt | hat überzeugt die Überzeugung, -en | to be convincing/compelling/impressive (not used for devices); to impress sb. (by sth.); to win sb. over (with sth.) |
 | [D147](month-05/day-147.md) | **sich bewerben** | bewirbt sich | hat sich beworben | — |
-| [D148](month-05/day-148.md) | **(sich) umdrehen** | dreht um | hat umgedreht | — |
+| [D148](month-05/day-148.md) | **(sich) umdrehen** | dreht um | hat umgedreht | to turn |
 | [D153](month-06/day-153.md) | **sich langweilen** | langweilt | hat gelangweilt | — |
 | [D153](month-06/day-153.md) | **(sich) unterhalten** | unterhält | hat unterhalten | to converse; amuse oneself |
-| [D161](month-06/day-161.md) | **(sich) verabreden** | verabredet | hat verabredet | — |
+| [D161](month-06/day-161.md) | **(sich) verabreden** | verabredet | hat verabredet | to arrange; agree on |
 | [D162](month-06/day-162.md) | **sich lohnen** | lohnt sich | hat sich gelohnt | to reward, recompense |
-| [D162](month-06/day-162.md) | **(sich) verabschieden** | verabschiedet | hat verabschiedet | — |
-| [D163](month-06/day-163.md) | **(sich) verändern** | verändert | hat verändert | — |
-| [D164](month-06/day-164.md) | **(sich) verbessern** | verbessert | hat verbessert | — |
+| [D162](month-06/day-162.md) | **(sich) verabschieden** | verabschiedet | hat verabschiedet | to say goodbye; dismiss |
+| [D163](month-06/day-163.md) | **(sich) verändern** | verändert | hat verändert | to modify |
+| [D164](month-06/day-164.md) | **(sich) verbessern** | verbessert | hat verbessert | to emend sth. |
 | [D165](month-06/day-165.md) | **sich eignen** | eignet sich | hat sich geeignet | — |
-| [D167](month-06/day-167.md) | **(sich) verbrennen** | verbrennt | hat verbrannt | — |
+| [D167](month-06/day-167.md) | **(sich) verbrennen** | verbrennt | hat verbrannt | to combust |
 | [D171](month-06/day-171.md) | **sich einigen** | einigt sich | hat sich geeinigt | — |
 | [D172](month-06/day-172.md) | **sich vergnügen** | vergnügt sich | hat sich vergnügt | — |
 | [D175](month-06/day-175.md) | **sich verhalten** | verhält sich | hat sich verhalten | to behave, act; be the case |
 | [D178](month-06/day-178.md) | **sich nähern** | nähert sich | hat sich genähert | — |
 | [D179](month-06/day-179.md) | **sich verlaufen** | verläuft sich | hat sich verlaufen | — |
-| [D180](month-06/day-180.md) | **(sich) verletzen** | verletzt | hat verletzt | — |
+| [D180](month-06/day-180.md) | **(sich) verletzen** | verletzt | hat verletzt | to break sth. {broke; broken} (fail to observe) |
 
 ### 4. Tricky Umlaut-Plural Nouns (Sample)
 
