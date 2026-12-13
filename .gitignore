@@ -1,0 +1,10 @@
+# Local OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+__pycache__/
+*.pyc
+.venv/
+# Keep copyrighted source PDFs out of git if placed locally
+*.pdf

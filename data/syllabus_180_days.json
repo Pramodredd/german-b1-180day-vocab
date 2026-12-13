@@ -1,0 +1,8581 @@
+{
+  "total_days": 180,
+  "phases": [
+    {
+      "start_day": 1,
+      "end_day": 30,
+      "title": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "description": "High-frequency 750-word core, all 22 Goethe Wortgruppen, essential articles, plurals, and core everyday verbs"
+    },
+    {
+      "start_day": 31,
+      "end_day": 60,
+      "title": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "description": "Completing core everyday vocabulary, separable/inseparable prefixes, and expanding B1 word families"
+    },
+    {
+      "start_day": 61,
+      "end_day": 90,
+      "title": "Month 3: Work, Society & Active Verb Mastery",
+      "description": "Mid-course B1 nouns, strong/irregular verb stems, Präteritum vs. Perfekt contrasts, and contextual clauses"
+    },
+    {
+      "start_day": 91,
+      "end_day": 120,
+      "title": "Month 4: Abstract Concepts, Media & Argumentation",
+      "description": "B1 opinion, cause/effect, work & civic vocabulary, reflexive verbs, and multi-clause transformations"
+    },
+    {
+      "start_day": 121,
+      "end_day": 150,
+      "title": "Month 5: Nuance, Precision & Extended Word Families",
+      "description": "Lower-frequency Goethe B1 vocabulary, prefix families, and complex verb collocations from 501 German Verbs"
+    },
+    {
+      "start_day": 151,
+      "end_day": 180,
+      "title": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "description": "Final B1 vocabulary, advanced Barron's 501 verbs, and full Goethe-Zertifikat B1 active production drills"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "Day 001: Abkürzungen + abfahren, empfangen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-001.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 11,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.1 ABKÜRZUNGEN"
+      ],
+      "review_days": [],
+      "word_ids": [
+        "G0006",
+        "G0639",
+        "G0640",
+        "G0641",
+        "G1439",
+        "G2423",
+        "G2424",
+        "G0007",
+        "G0432",
+        "G0433",
+        "G0434",
+        "G1486",
+        "G2018",
+        "G2772",
+        "W039",
+        "G0001",
+        "G1051",
+        "G1672",
+        "G2711",
+        "W376"
+      ],
+      "featured_verbs": [
+        "abfahren",
+        "empfangen",
+        "legen",
+        "übernachten"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Day 002: Anglizismen + abgeben, empfehlen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-002.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 11,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.2 ANGLIZISMEN"
+      ],
+      "review_days": [
+        1
+      ],
+      "word_ids": [
+        "G0011",
+        "G0642",
+        "G0643",
+        "G1456",
+        "G1457",
+        "G2437",
+        "G2438",
+        "G0026",
+        "G0436",
+        "G1000",
+        "G1491",
+        "G2030",
+        "G2773",
+        "G2774",
+        "W051",
+        "G0005",
+        "G1052",
+        "G1673",
+        "G2714",
+        "W388"
+      ],
+      "featured_verbs": [
+        "abgeben",
+        "empfehlen",
+        "lernen",
+        "überweisen"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Day 003: Anweisungssprache Zertifikat B1 + abholen, enden",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-003.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 8,
+        "word_families": 6
+      },
+      "wortgruppen": [
+        "1.3 ANWEISUNGSSPRACHE ZERTIFIKAT B1"
+      ],
+      "review_days": [
+        2
+      ],
+      "word_ids": [
+        "G0015",
+        "G0644",
+        "G0645",
+        "G0646",
+        "G1458",
+        "G1459",
+        "G2462",
+        "G2463",
+        "G0439",
+        "G0440",
+        "G1021",
+        "G1498",
+        "G2031",
+        "G2776",
+        "G2777",
+        "G2778",
+        "G0048",
+        "G1060",
+        "G1061",
+        "G1062",
+        "G2731",
+        "W389"
+      ],
+      "featured_verbs": [
+        "abholen",
+        "enden",
+        "lesen",
+        "umziehen"
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Day 004: Bildungseinrichtungen + anbieten, entschuldigen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-004.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 12,
+        "verbs": 3,
+        "other": 7,
+        "word_families": 6
+      },
+      "wortgruppen": [
+        "1.4 BILDUNGSEINRICHTUNGEN"
+      ],
+      "review_days": [
+        3,
+        1
+      ],
+      "word_ids": [
+        "G0069",
+        "G0070",
+        "G0071",
+        "G0664",
+        "G0665",
+        "G2464",
+        "G0059",
+        "G0060",
+        "G0061",
+        "G0453",
+        "G1022",
+        "G1023",
+        "G1024",
+        "G2050",
+        "G2799",
+        "G2800",
+        "G2801",
+        "G1066",
+        "G1681",
+        "G1682",
+        "G2733",
+        "W397"
+      ],
+      "featured_verbs": [
+        "anbieten",
+        "entschuldigen",
+        "umziehen"
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Day 005: Bildung: Schulfächer + anfangen, erklären",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-005.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 11,
+        "verbs": 3,
+        "other": 7,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.5 BILDUNG: SCHULFÄCHER"
+      ],
+      "review_days": [
+        4,
+        2
+      ],
+      "word_ids": [
+        "G0078",
+        "G0079",
+        "G0080",
+        "G0701",
+        "G0702",
+        "G2486",
+        "G2487",
+        "G0090",
+        "G0454",
+        "G1046",
+        "G1524",
+        "G2061",
+        "G2803",
+        "W053",
+        "W055",
+        "G0058",
+        "G1109",
+        "G1678",
+        "G1696",
+        "G2741",
+        "W462"
+      ],
+      "featured_verbs": [
+        "anfangen",
+        "erklären",
+        "unterrichten"
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Day 006: Bildung: Schulnoten + anklicken, erlauben",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-006.md",
+      "total_words": 23,
+      "counts": {
+        "nouns": 12,
+        "verbs": 4,
+        "other": 7,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.6 BILDUNG: SCHULNOTEN"
+      ],
+      "review_days": [
+        5,
+        3
+      ],
+      "word_ids": [
+        "G0088",
+        "G0704",
+        "G0705",
+        "G1497",
+        "G2492",
+        "G0037",
+        "G0098",
+        "G0455",
+        "G0997",
+        "G1054",
+        "G1533",
+        "G2066",
+        "G2817",
+        "W054",
+        "W056",
+        "G0072",
+        "G1121",
+        "G1122",
+        "G1123",
+        "G1701",
+        "G1702",
+        "G1703",
+        "W463"
+      ],
+      "featured_verbs": [
+        "anklicken",
+        "erlauben",
+        "machen",
+        "unterschreiben"
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Day 007: Farben + ankommen, erzählen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-007.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 7,
+        "word_families": 5
+      },
+      "wortgruppen": [
+        "1.7 FARBEN"
+      ],
+      "review_days": [
+        6,
+        4
+      ],
+      "word_ids": [
+        "G0089",
+        "G0729",
+        "G0730",
+        "G1561",
+        "G1562",
+        "G1563",
+        "G2520",
+        "G2521",
+        "G2522",
+        "G0458",
+        "G1059",
+        "G1549",
+        "G1550",
+        "G2067",
+        "G2068",
+        "W057",
+        "G0150",
+        "G1127",
+        "G1707",
+        "G2757",
+        "W479"
+      ],
+      "featured_verbs": [
+        "ankommen",
+        "erzählen",
+        "mieten",
+        "verbieten"
+      ]
+    },
+    {
+      "day": 8,
+      "title": "Day 008: Himmelsrichtungen + anmelden, essen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-008.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 11,
+        "verbs": 4,
+        "other": 6,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.8 HIMMELSRICHTUNGEN"
+      ],
+      "review_days": [
+        7,
+        5,
+        1
+      ],
+      "word_ids": [
+        "G0094",
+        "G0095",
+        "G0734",
+        "G0735",
+        "G1586",
+        "G2531",
+        "G0105",
+        "G0473",
+        "G1064",
+        "G1065",
+        "G1566",
+        "G2079",
+        "G2818",
+        "G2823",
+        "W120",
+        "G0151",
+        "G1131",
+        "G1716",
+        "G2742",
+        "G2758",
+        "W496"
+      ],
+      "featured_verbs": [
+        "anmelden",
+        "essen",
+        "möchten",
+        "verdienen"
+      ]
+    },
+    {
+      "day": 9,
+      "title": "Day 009: Länder, Kontinente, Nationalitäten (Staatsangehörigkeiten), Sprachen + anrufen, fehlen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-009.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 11,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.9 LÄNDER, KONTINENTE, NATIONALITÄTEN (STAATSANGEHÖRIGKEITEN), SPRACHEN"
+      ],
+      "review_days": [
+        8,
+        6,
+        2
+      ],
+      "word_ids": [
+        "G0099",
+        "G0100",
+        "G0101",
+        "G0781",
+        "G1594",
+        "G2548",
+        "G2549",
+        "G0124",
+        "G0486",
+        "G1074",
+        "G1075",
+        "G1578",
+        "G2086",
+        "G2087",
+        "G2835",
+        "W130",
+        "G0179",
+        "G1140",
+        "G1717",
+        "G2759",
+        "W502"
+      ],
+      "featured_verbs": [
+        "anrufen",
+        "fehlen",
+        "mögen",
+        "verhindern",
+        "verkaufen"
+      ]
+    },
+    {
+      "day": 10,
+      "title": "Day 010: Politische Begriffe + antworten, feiern",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-010.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 12,
+        "verbs": 3,
+        "other": 7,
+        "word_families": 5
+      },
+      "wortgruppen": [
+        "1.10 POLITISCHE BEGRIFFE"
+      ],
+      "review_days": [
+        9,
+        7,
+        3
+      ],
+      "word_ids": [
+        "G0117",
+        "G0118",
+        "G0783",
+        "G0784",
+        "G0785",
+        "G0786",
+        "G2566",
+        "G2567",
+        "G2568",
+        "G0523",
+        "G1079",
+        "G1584",
+        "G1585",
+        "G2089",
+        "W001",
+        "W195",
+        "G0239",
+        "G1172",
+        "G1889",
+        "G1890",
+        "G2826",
+        "W518"
+      ],
+      "featured_verbs": [
+        "antworten",
+        "feiern",
+        "vermieten"
+      ]
+    },
+    {
+      "day": 11,
+      "title": "Day 011: Tiere + anzeigen, fernsehen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-011.md",
+      "total_words": 23,
+      "counts": {
+        "nouns": 15,
+        "verbs": 3,
+        "other": 5,
+        "word_families": 5
+      },
+      "wortgruppen": [
+        "1.11 TIERE"
+      ],
+      "review_days": [
+        10,
+        8,
+        4
+      ],
+      "word_ids": [
+        "G0120",
+        "G0121",
+        "G0791",
+        "G0792",
+        "G0793",
+        "G2595",
+        "G0128",
+        "G0529",
+        "G1088",
+        "G1089",
+        "G1090",
+        "G1091",
+        "G1092",
+        "G2139",
+        "W002",
+        "W198",
+        "G0250",
+        "G0251",
+        "G1174",
+        "G1901",
+        "G1902",
+        "G2832",
+        "W579"
+      ],
+      "featured_verbs": [
+        "anzeigen",
+        "fernsehen",
+        "verstehen"
+      ]
+    },
+    {
+      "day": 12,
+      "title": "Day 012: Währungen, Masse Und Gewichte + anziehen, finden",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-012.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 9,
+        "verbs": 5,
+        "other": 7,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.12 WÄHRUNGEN, MASSE UND GEWICHTE"
+      ],
+      "review_days": [
+        11,
+        9,
+        5
+      ],
+      "word_ids": [
+        "G0122",
+        "G0815",
+        "G1464",
+        "G1715",
+        "G2653",
+        "G2654",
+        "G0143",
+        "G0550",
+        "G1098",
+        "G1512",
+        "G1513",
+        "G1609",
+        "G1610",
+        "G2143",
+        "W004",
+        "W214",
+        "G0292",
+        "G1204",
+        "G1940",
+        "G2850",
+        "W606"
+      ],
+      "featured_verbs": [
+        "anziehen",
+        "finden",
+        "lieben",
+        "öffnen",
+        "vorstellen"
+      ]
+    },
+    {
+      "day": 13,
+      "title": "Day 013: Zahlen, Bruchzahlen + arbeiten, Arbeit",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-013.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 13,
+        "verbs": 1,
+        "other": 8,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.13 ZAHLEN, BRUCHZAHLEN"
+      ],
+      "review_days": [
+        12,
+        10,
+        6
+      ],
+      "word_ids": [
+        "G0130",
+        "G0131",
+        "G0132",
+        "G0133",
+        "G0134",
+        "G0135",
+        "G0136",
+        "G0137",
+        "G0554",
+        "G0555",
+        "G1115",
+        "G1621",
+        "G2150",
+        "G2151",
+        "W005",
+        "W216",
+        "G0299",
+        "G0300",
+        "G1211",
+        "G2022",
+        "G2851",
+        "W607"
+      ],
+      "featured_verbs": [
+        "arbeiten"
+      ]
+    },
+    {
+      "day": 14,
+      "title": "Day 014: Zeit + aufhören, fliegen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-014.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 13,
+        "verbs": 3,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.14 ZEIT"
+      ],
+      "review_days": [
+        13,
+        11,
+        7
+      ],
+      "word_ids": [
+        "G0161",
+        "G0826",
+        "G0854",
+        "G0855",
+        "G0856",
+        "G0857",
+        "G0858",
+        "G0157",
+        "G0565",
+        "G1118",
+        "G1641",
+        "G1642",
+        "G1643",
+        "G2184",
+        "G2185",
+        "G2186",
+        "G2187",
+        "G1223",
+        "G2025",
+        "G2875",
+        "W608"
+      ],
+      "featured_verbs": [
+        "aufhören",
+        "fliegen",
+        "fotografieren"
+      ]
+    },
+    {
+      "day": 15,
+      "title": "Day 015: Datum + aufstehen, fragen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-015.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 13,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 5
+      },
+      "wortgruppen": [
+        "1.14.1 DATUM"
+      ],
+      "review_days": [
+        14,
+        12,
+        8,
+        1
+      ],
+      "word_ids": [
+        "G0170",
+        "G0859",
+        "G0860",
+        "G1844",
+        "G1845",
+        "G2685",
+        "G2686",
+        "G2687",
+        "G0176",
+        "G0569",
+        "G0570",
+        "G0571",
+        "G1694",
+        "G2188",
+        "G2189",
+        "G2190",
+        "G2191",
+        "G1229",
+        "G2044",
+        "W016",
+        "W617"
+      ],
+      "featured_verbs": [
+        "aufstehen",
+        "fragen",
+        "prüfen",
+        "waschen"
+      ]
+    },
+    {
+      "day": 16,
+      "title": "Day 016: Feiertage + ausfüllen, freuen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-016.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 11,
+        "verbs": 4,
+        "other": 7,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.14.2 FEIERTAGE"
+      ],
+      "review_days": [
+        15,
+        13,
+        9,
+        2
+      ],
+      "word_ids": [
+        "G0189",
+        "G0870",
+        "G0871",
+        "G1872",
+        "G1873",
+        "G2716",
+        "G0177",
+        "G0574",
+        "G1139",
+        "G1144",
+        "G1720",
+        "G2200",
+        "G2201",
+        "G2202",
+        "W008",
+        "W245",
+        "G0392",
+        "G1247",
+        "G1248",
+        "G1249",
+        "W040",
+        "W656"
+      ],
+      "featured_verbs": [
+        "ausfüllen",
+        "freuen",
+        "rauchen",
+        "werden"
+      ]
+    },
+    {
+      "day": 17,
+      "title": "Day 017: Jahreszeiten + ausmachen, frühstücken",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-017.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 14,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.14.3 JAHRESZEITEN"
+      ],
+      "review_days": [
+        16,
+        14,
+        10,
+        3
+      ],
+      "word_ids": [
+        "G0199",
+        "G0887",
+        "G0888",
+        "G1883",
+        "G1884",
+        "G1885",
+        "G2735",
+        "G2736",
+        "G0188",
+        "G0598",
+        "G1157",
+        "G1721",
+        "G2228",
+        "W009",
+        "W231",
+        "W269",
+        "G0413",
+        "G1263",
+        "G1264",
+        "G1265",
+        "W041",
+        "W665"
+      ],
+      "featured_verbs": [
+        "ausmachen",
+        "frühstücken",
+        "rechnen",
+        "wiederholen"
+      ]
+    },
+    {
+      "day": 18,
+      "title": "Day 018: Monatsnamen + aussehen, geben",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-018.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 12,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 5
+      },
+      "wortgruppen": [
+        "1.14.4 MONATSNAMEN"
+      ],
+      "review_days": [
+        17,
+        15,
+        11,
+        4
+      ],
+      "word_ids": [
+        "G0207",
+        "G0919",
+        "G1471",
+        "G1915",
+        "G1916",
+        "G1917",
+        "G2752",
+        "G2753",
+        "G0191",
+        "G0638",
+        "G1161",
+        "G1162",
+        "G1723",
+        "G2246",
+        "G2247",
+        "W010",
+        "W271",
+        "G0418",
+        "G0419",
+        "G2078",
+        "W042",
+        "W666"
+      ],
+      "featured_verbs": [
+        "aussehen",
+        "geben",
+        "liegen",
+        "reisen",
+        "wissen"
+      ]
+    },
+    {
+      "day": 19,
+      "title": "Day 019: Tageszeiten + ausziehen, gefallen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-019.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 11,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [
+        "1.14.5 TAGESZEITEN"
+      ],
+      "review_days": [
+        18,
+        16,
+        12,
+        5
+      ],
+      "word_ids": [
+        "G0222",
+        "G0935",
+        "G1618",
+        "G1927",
+        "G1928",
+        "G2761",
+        "G2762",
+        "G2763",
+        "G2764",
+        "G2765",
+        "G1212",
+        "G1741",
+        "G1742",
+        "G1743",
+        "W011",
+        "W283",
+        "G0465",
+        "G1286",
+        "G2090",
+        "W043",
+        "W704"
+      ],
+      "featured_verbs": [
+        "ausziehen",
+        "gefallen",
+        "müssen",
+        "reparieren",
+        "wohnen"
+      ]
+    },
+    {
+      "day": 20,
+      "title": "Day 020: Uhrzeit + backen, gehen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-020.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 11,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.14.6 UHRZEIT"
+      ],
+      "review_days": [
+        19,
+        17,
+        13,
+        6
+      ],
+      "word_ids": [
+        "G0228",
+        "G0229",
+        "G0949",
+        "G1942",
+        "G2674",
+        "G2675",
+        "G2769",
+        "G0197",
+        "G0198",
+        "G0727",
+        "G1227",
+        "G1750",
+        "G2280",
+        "W012",
+        "W243",
+        "W288",
+        "G0476",
+        "G1295",
+        "G2093",
+        "G2094",
+        "W044",
+        "W718"
+      ],
+      "featured_verbs": [
+        "backen",
+        "gehen",
+        "riechen",
+        "wandern",
+        "wollen"
+      ]
+    },
+    {
+      "day": 21,
+      "title": "Day 021: Wochentage + baden, gehören",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-021.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 13,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 4
+      },
+      "wortgruppen": [
+        "1.14.7 WOCHENTAGE"
+      ],
+      "review_days": [
+        20,
+        18,
+        14,
+        7
+      ],
+      "word_ids": [
+        "G0230",
+        "G0231",
+        "G0232",
+        "G0950",
+        "G1972",
+        "G2787",
+        "G2788",
+        "G0221",
+        "G0766",
+        "G1230",
+        "G1756",
+        "G2258",
+        "G2259",
+        "G2307",
+        "W013",
+        "W312",
+        "G0481",
+        "G1384",
+        "G1385",
+        "G2100",
+        "W045"
+      ],
+      "featured_verbs": [
+        "baden",
+        "gehören",
+        "sagen",
+        "zahlen"
+      ]
+    },
+    {
+      "day": 22,
+      "title": "Day 022: Zeitangaben + bedeuten, gewinnen",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-022.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 7,
+        "word_families": 6
+      },
+      "wortgruppen": [
+        "1.14.8 ZEITANGABEN"
+      ],
+      "review_days": [
+        21,
+        19,
+        15,
+        8
+      ],
+      "word_ids": [
+        "G0268",
+        "G0269",
+        "G1001",
+        "G1002",
+        "G1994",
+        "G1995",
+        "G2853",
+        "G2854",
+        "G2855",
+        "G0771",
+        "G0772",
+        "G1757",
+        "G2324",
+        "G2325",
+        "W014",
+        "W313",
+        "G0496",
+        "G1398",
+        "G2135",
+        "W046"
+      ],
+      "featured_verbs": [
+        "bedeuten",
+        "gewinnen",
+        "schalten",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "day": 23,
+      "title": "Day 023: beginnen, glauben, Beginn",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-023.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 11,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 5
+      },
+      "wortgruppen": [],
+      "review_days": [
+        22,
+        20,
+        16,
+        9
+      ],
+      "word_ids": [
+        "G0280",
+        "G0281",
+        "G1016",
+        "G2008",
+        "G2681",
+        "G2861",
+        "G0196",
+        "G0225",
+        "G0226",
+        "G0782",
+        "G1253",
+        "G1254",
+        "G1255",
+        "G2334",
+        "W015",
+        "W334",
+        "G0511",
+        "G0512",
+        "G1415",
+        "G1416",
+        "G2140",
+        "W047"
+      ],
+      "featured_verbs": [
+        "beginnen",
+        "glauben",
+        "scheinen",
+        "warten",
+        "zu sein"
+      ]
+    },
+    {
+      "day": 24,
+      "title": "Day 024: bekommen, gratulieren, Ansage",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-024.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 11,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 5
+      },
+      "wortgruppen": [],
+      "review_days": [
+        23,
+        21,
+        17,
+        10
+      ],
+      "word_ids": [
+        "G0302",
+        "G1030",
+        "G1657",
+        "G2011",
+        "V118",
+        "G0102",
+        "G0223",
+        "G0224",
+        "G0233",
+        "G0234",
+        "G0235",
+        "G0236",
+        "G1765",
+        "G2339",
+        "G2340",
+        "W017",
+        "W346",
+        "G0530",
+        "G0531",
+        "G2167",
+        "G2168",
+        "W048"
+      ],
+      "featured_verbs": [
+        "bekommen",
+        "gratulieren",
+        "nehmen",
+        "schicken",
+        "fahren"
+      ]
+    },
+    {
+      "day": 25,
+      "title": "Day 025: benutzen, grillen, Ordner",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-025.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 12,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        24,
+        22,
+        18,
+        11
+      ],
+      "word_ids": [
+        "G0309",
+        "G1035",
+        "G1734",
+        "G1735",
+        "G1736",
+        "V191",
+        "G0237",
+        "G0689",
+        "G0810",
+        "G1258",
+        "G1758",
+        "G1799",
+        "G2345",
+        "W018",
+        "W347",
+        "G0533",
+        "G1267",
+        "G1418",
+        "G2172",
+        "G2173",
+        "W049"
+      ],
+      "featured_verbs": [
+        "benutzen",
+        "grillen",
+        "ordnen",
+        "kaufen"
+      ]
+    },
+    {
+      "day": 26,
+      "title": "Day 026: besichtigen, grüßen, Gruß",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-026.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 12,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        25,
+        23,
+        19,
+        12
+      ],
+      "word_ids": [
+        "G0339",
+        "G1047",
+        "G1048",
+        "G2033",
+        "V276",
+        "G0125",
+        "G0238",
+        "G0807",
+        "G0808",
+        "G0809",
+        "G1276",
+        "G1277",
+        "G1278",
+        "G2347",
+        "W019",
+        "W348",
+        "G0548",
+        "G1429",
+        "G2344",
+        "W050"
+      ],
+      "featured_verbs": [
+        "besichtigen",
+        "grüßen",
+        "schmecken",
+        "regnen"
+      ]
+    },
+    {
+      "day": 27,
+      "title": "Day 027: bestellen, haben, Plan",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-027.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 13,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        26,
+        24,
+        20,
+        13
+      ],
+      "word_ids": [
+        "G0349",
+        "G1055",
+        "G1795",
+        "G1796",
+        "G1797",
+        "V317",
+        "G0240",
+        "G0812",
+        "G0817",
+        "G1279",
+        "G1804",
+        "G1805",
+        "G1806",
+        "G2351",
+        "W020",
+        "W367",
+        "G0581",
+        "G1437",
+        "G2370",
+        "G2371",
+        "W052"
+      ],
+      "featured_verbs": [
+        "bestellen",
+        "haben",
+        "planen",
+        "schlafen"
+      ]
+    },
+    {
+      "day": 28,
+      "title": "Day 028: besuchen, halten, Besuch",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-028.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 13,
+        "verbs": 3,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        27,
+        25,
+        21,
+        14
+      ],
+      "word_ids": [
+        "G0352",
+        "G0353",
+        "G1070",
+        "G1071",
+        "G1072",
+        "V488",
+        "G0243",
+        "G0820",
+        "G1233",
+        "G1280",
+        "G1811",
+        "G1812",
+        "G1813",
+        "G2358",
+        "W021",
+        "W386",
+        "G0589",
+        "G1444",
+        "G2416",
+        "W065"
+      ],
+      "featured_verbs": [
+        "besuchen",
+        "halten",
+        "wiederholen"
+      ]
+    },
+    {
+      "day": 29,
+      "title": "Day 029: bezahlen, heiraten, Arzt",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-029.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 10,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        28,
+        26,
+        22,
+        15
+      ],
+      "word_ids": [
+        "G0373",
+        "G1101",
+        "G2026",
+        "G2088",
+        "W079",
+        "G0146",
+        "G0244",
+        "G0822",
+        "G1256",
+        "G1289",
+        "G1815",
+        "G1816",
+        "G2360",
+        "W022",
+        "W394",
+        "G0607",
+        "G1417",
+        "G1447",
+        "G2445",
+        "W118"
+      ],
+      "featured_verbs": [
+        "bezahlen",
+        "heiraten",
+        "schließen",
+        "sehen",
+        "ankreuzen"
+      ]
+    },
+    {
+      "day": 30,
+      "title": "Day 030: bitten, heißen, Bitte",
+      "phase": "Month 1: Everyday Foundations & Thematic Word Groups",
+      "file": "days/day-030.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 6,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        29,
+        27,
+        23,
+        16
+      ],
+      "word_ids": [
+        "G0389",
+        "G0390",
+        "G0391",
+        "G1103",
+        "G2092",
+        "W080",
+        "G0245",
+        "G0833",
+        "G0834",
+        "G0835",
+        "G1294",
+        "G1820",
+        "G2363",
+        "W023",
+        "W399",
+        "G0733",
+        "G1449",
+        "G2048",
+        "G2467",
+        "W148"
+      ],
+      "featured_verbs": [
+        "bitten",
+        "heißen",
+        "sein",
+        "anmachen"
+      ]
+    },
+    {
+      "day": 31,
+      "title": "Day 031: bleiben, helfen, Hilfe",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-031.md",
+      "total_words": 23,
+      "counts": {
+        "nouns": 18,
+        "verbs": 4,
+        "other": 1,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        30,
+        28,
+        24,
+        17,
+        1
+      ],
+      "word_ids": [
+        "G0395",
+        "G1107",
+        "G1108",
+        "G2132",
+        "G2133",
+        "W089",
+        "G0256",
+        "G0847",
+        "G1316",
+        "G1599",
+        "G1821",
+        "G2366",
+        "W006",
+        "W024",
+        "W436",
+        "G0751",
+        "G0752",
+        "G0753",
+        "G0754",
+        "G0755",
+        "G0756",
+        "G0757",
+        "G0758"
+      ],
+      "featured_verbs": [
+        "bleiben",
+        "helfen",
+        "sitzen",
+        "an sein"
+      ]
+    },
+    {
+      "day": 32,
+      "title": "Day 032: brauchen, holen, Schreiben",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-032.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 9,
+        "verbs": 5,
+        "other": 8,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        31,
+        29,
+        25,
+        18,
+        2
+      ],
+      "word_ids": [
+        "G0416",
+        "G1151",
+        "G2053",
+        "G2054",
+        "G2055",
+        "G2146",
+        "W107",
+        "G0261",
+        "G0861",
+        "G1317",
+        "G1822",
+        "G1823",
+        "G2394",
+        "W025",
+        "W467",
+        "G0765",
+        "G1460",
+        "G1465",
+        "G1466",
+        "G1467",
+        "G2477",
+        "W157"
+      ],
+      "featured_verbs": [
+        "brauchen",
+        "holen",
+        "schreiben",
+        "sollen",
+        "auf sein"
+      ]
+    },
+    {
+      "day": 33,
+      "title": "Day 033: bringen, hören, Hörer",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-033.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 12,
+        "verbs": 3,
+        "other": 6,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        32,
+        30,
+        26,
+        19,
+        3
+      ],
+      "word_ids": [
+        "G0430",
+        "G1154",
+        "G1155",
+        "G2178",
+        "G2179",
+        "G2180",
+        "G2181",
+        "G2182",
+        "G0263",
+        "G0872",
+        "G0873",
+        "G0874",
+        "G1830",
+        "G2444",
+        "W026",
+        "W515",
+        "G0794",
+        "G1475",
+        "G1476",
+        "G2547",
+        "W159"
+      ],
+      "featured_verbs": [
+        "bringen",
+        "hören",
+        "spielen"
+      ]
+    },
+    {
+      "day": 34,
+      "title": "Day 034: buchstabieren, informieren, Buchstabe",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-034.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 14,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 5
+      },
+      "wortgruppen": [],
+      "review_days": [
+        33,
+        31,
+        27,
+        20,
+        4
+      ],
+      "word_ids": [
+        "G0442",
+        "G0443",
+        "G1179",
+        "G1180",
+        "G2192",
+        "W123",
+        "G0294",
+        "G0892",
+        "G0893",
+        "G1340",
+        "G1839",
+        "G2493",
+        "W007",
+        "W027",
+        "W527",
+        "G0863",
+        "G0864",
+        "G0865",
+        "G0866",
+        "G2607",
+        "G2608",
+        "W160"
+      ],
+      "featured_verbs": [
+        "buchstabieren",
+        "informieren",
+        "sprechen",
+        "aussteigen"
+      ]
+    },
+    {
+      "day": 35,
+      "title": "Day 035: danken, stehen, Dank",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-035.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 10,
+        "verbs": 3,
+        "other": 8,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        34,
+        32,
+        28,
+        21,
+        5
+      ],
+      "word_ids": [
+        "G0477",
+        "G0478",
+        "G0479",
+        "G0480",
+        "G2222",
+        "W287",
+        "G0296",
+        "G0899",
+        "G0900",
+        "G0901",
+        "G0902",
+        "G1380",
+        "G1848",
+        "G1849",
+        "W028",
+        "W529",
+        "G0868",
+        "G1508",
+        "G2476",
+        "G2615",
+        "W170"
+      ],
+      "featured_verbs": [
+        "danken",
+        "stehen",
+        "abfliegen"
+      ]
+    },
+    {
+      "day": 36,
+      "title": "Day 036: dauern, kochen, Dauer",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-036.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 8,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        35,
+        33,
+        29,
+        22,
+        6
+      ],
+      "word_ids": [
+        "G0488",
+        "G0489",
+        "G1314",
+        "G1315",
+        "G2229",
+        "W486",
+        "G0322",
+        "G0323",
+        "G0324",
+        "G0913",
+        "G1381",
+        "G1874",
+        "G2507",
+        "W029",
+        "W557",
+        "G0886",
+        "G1496",
+        "G1535",
+        "G1536",
+        "G2616",
+        "W197"
+      ],
+      "featured_verbs": [
+        "dauern",
+        "kochen",
+        "stellen",
+        "mitbringen"
+      ]
+    },
+    {
+      "day": 37,
+      "title": "Day 037: drucken, kommen, Drucker",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-037.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 12,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        36,
+        34,
+        30,
+        23,
+        7
+      ],
+      "word_ids": [
+        "G0541",
+        "G0542",
+        "G1319",
+        "G2272",
+        "G2273",
+        "G2274",
+        "G2275",
+        "W487",
+        "G0363",
+        "G0915",
+        "G0916",
+        "G0917",
+        "G1914",
+        "G2532",
+        "W030",
+        "W570",
+        "G0896",
+        "G1542",
+        "G2627",
+        "W151",
+        "W208"
+      ],
+      "featured_verbs": [
+        "drucken",
+        "kommen",
+        "studieren",
+        "mitkommen"
+      ]
+    },
+    {
+      "day": 38,
+      "title": "Day 038: drücken, können, Druck",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-038.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 11,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 6
+      },
+      "wortgruppen": [],
+      "review_days": [
+        37,
+        35,
+        31,
+        24,
+        8
+      ],
+      "word_ids": [
+        "G0543",
+        "G0544",
+        "G1329",
+        "G2283",
+        "W122",
+        "W488",
+        "G0376",
+        "G0927",
+        "G0928",
+        "G1382",
+        "G1383",
+        "G1386",
+        "G1387",
+        "G2550",
+        "W031",
+        "W637",
+        "G0939",
+        "G0940",
+        "G1543",
+        "G2629",
+        "G2630",
+        "W211"
+      ],
+      "featured_verbs": [
+        "drücken",
+        "können",
+        "suchen",
+        "aus sein",
+        "mitmachen"
+      ]
+    },
+    {
+      "day": 39,
+      "title": "Day 039: dürfen, kennen, Kosten (Pl.)",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-039.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 9,
+        "verbs": 5,
+        "other": 7,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        38,
+        36,
+        32,
+        25,
+        9
+      ],
+      "word_ids": [
+        "G0553",
+        "G1270",
+        "G1271",
+        "G1349",
+        "G1350",
+        "G1351",
+        "W489",
+        "G0378",
+        "G0952",
+        "G1389",
+        "G1935",
+        "G1938",
+        "G2651",
+        "G2652",
+        "W032",
+        "W713",
+        "G0970",
+        "G0971",
+        "G1574",
+        "G2676",
+        "W213"
+      ],
+      "featured_verbs": [
+        "dürfen",
+        "kennen",
+        "kennenlernen",
+        "kosten",
+        "mitnehmen"
+      ]
+    },
+    {
+      "day": 40,
+      "title": "Day 040: duschen, kosten, Dusche",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-040.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 12,
+        "verbs": 4,
+        "other": 6,
+        "word_families": 5
+      },
+      "wortgruppen": [],
+      "review_days": [
+        39,
+        37,
+        33,
+        26,
+        10
+      ],
+      "word_ids": [
+        "G0556",
+        "G0557",
+        "G1352",
+        "G2305",
+        "G2306",
+        "G2326",
+        "G2327",
+        "G2328",
+        "G2329",
+        "G0960",
+        "G1406",
+        "G1963",
+        "G1964",
+        "G2658",
+        "W033",
+        "W714",
+        "G0976",
+        "G1595",
+        "G1596",
+        "G1597",
+        "G2682",
+        "W252"
+      ],
+      "featured_verbs": [
+        "duschen",
+        "kosten",
+        "tanzen",
+        "teilen"
+      ]
+    },
+    {
+      "day": 41,
+      "title": "Day 041: eilen, kriegen, Eile",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-041.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 7,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        40,
+        38,
+        34,
+        27,
+        11
+      ],
+      "word_ids": [
+        "G0578",
+        "G0579",
+        "G0580",
+        "G1373",
+        "G2333",
+        "W546",
+        "W600",
+        "G0396",
+        "G0969",
+        "G1410",
+        "G1411",
+        "G1971",
+        "G2688",
+        "W034",
+        "G0057",
+        "G0994",
+        "G1604",
+        "G2049",
+        "G2683",
+        "W261"
+      ],
+      "featured_verbs": [
+        "eilen",
+        "kriegen",
+        "telefonieren",
+        "Rad fahren",
+        "an sein"
+      ]
+    },
+    {
+      "day": 42,
+      "title": "Day 042: einkaufen, kümmern, Einkauf",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-042.md",
+      "total_words": 22,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 8,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        41,
+        39,
+        35,
+        28,
+        12
+      ],
+      "word_ids": [
+        "G0602",
+        "G0603",
+        "G1388",
+        "G2342",
+        "G2343",
+        "W601",
+        "G0385",
+        "G0397",
+        "G0978",
+        "G1442",
+        "G1975",
+        "G2501",
+        "G2701",
+        "W035",
+        "G0381",
+        "G1017",
+        "G1018",
+        "G1019",
+        "G1020",
+        "G1622",
+        "G2684",
+        "W311"
+      ],
+      "featured_verbs": [
+        "einkaufen",
+        "kümmern",
+        "testen",
+        "auf sein"
+      ]
+    },
+    {
+      "day": 43,
+      "title": "Day 043: einladen, lachen, Einladung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-043.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 6,
+        "word_families": 5
+      },
+      "wortgruppen": [],
+      "review_days": [
+        42,
+        40,
+        36,
+        29,
+        13
+      ],
+      "word_ids": [
+        "G0605",
+        "G0606",
+        "G1405",
+        "G2388",
+        "G2389",
+        "W602",
+        "G0404",
+        "G0980",
+        "G1334",
+        "G1335",
+        "G1461",
+        "G1978",
+        "G1979",
+        "G2708",
+        "G2709",
+        "W036",
+        "G1039",
+        "G1658",
+        "G2697",
+        "W330"
+      ],
+      "featured_verbs": [
+        "einladen",
+        "lachen",
+        "treffen",
+        "weg sein"
+      ]
+    },
+    {
+      "day": 44,
+      "title": "Day 044: einsteigen, laufen, Schwimmbad",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-044.md",
+      "total_words": 20,
+      "counts": {
+        "nouns": 10,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        43,
+        41,
+        37,
+        30,
+        14
+      ],
+      "word_ids": [
+        "G0618",
+        "G1426",
+        "G2083",
+        "G2084",
+        "G2398",
+        "G2399",
+        "W699",
+        "G0409",
+        "G0988",
+        "G1463",
+        "G1985",
+        "G2728",
+        "G2729",
+        "W037",
+        "G0386",
+        "G1040",
+        "G1041",
+        "G1665",
+        "G2704",
+        "W341"
+      ],
+      "featured_verbs": [
+        "einsteigen",
+        "laufen",
+        "schwimmen",
+        "trinken",
+        "weh tun"
+      ]
+    },
+    {
+      "day": 45,
+      "title": "Day 045: eintreten, leben, Eintritt",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-045.md",
+      "total_words": 21,
+      "counts": {
+        "nouns": 13,
+        "verbs": 3,
+        "other": 5,
+        "word_families": 5
+      },
+      "wortgruppen": [],
+      "review_days": [
+        44,
+        42,
+        38,
+        31,
+        15
+      ],
+      "word_ids": [
+        "G0621",
+        "G0622",
+        "G1432",
+        "G1433",
+        "G1434",
+        "G1435",
+        "G2407",
+        "G0423",
+        "G0424",
+        "G0425",
+        "G0993",
+        "G1468",
+        "G2016",
+        "G2743",
+        "G2744",
+        "W038",
+        "G1050",
+        "G1669",
+        "G2705",
+        "G2706",
+        "W375"
+      ],
+      "featured_verbs": [
+        "eintreten",
+        "leben",
+        "tun"
+      ]
+    },
+    {
+      "day": 46,
+      "title": "Day 046: abbiegen, entdecken, Eisenbahn",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-046.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 5,
+        "verbs": 7,
+        "other": 6,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        45,
+        43,
+        39,
+        32,
+        16
+      ],
+      "word_ids": [
+        "G0002",
+        "G0651",
+        "G1698",
+        "G1699",
+        "G2560",
+        "G2561",
+        "G0633",
+        "G1173",
+        "G1547",
+        "G1934",
+        "G2338",
+        "G0028",
+        "G0907",
+        "G1752",
+        "G2646",
+        "V049",
+        "V351",
+        "V380"
+      ],
+      "featured_verbs": [
+        "abbiegen",
+        "entdecken",
+        "nützen",
+        "verlieben",
+        "beten"
+      ]
+    },
+    {
+      "day": 47,
+      "title": "Day 047: abhängen, entfernen, Entfernung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-047.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        46,
+        44,
+        40,
+        33,
+        17
+      ],
+      "word_ids": [
+        "G0012",
+        "G0013",
+        "G0652",
+        "G0653",
+        "G1712",
+        "G2562",
+        "G2563",
+        "G2564",
+        "G1177",
+        "G1548",
+        "G1937",
+        "G2341",
+        "G0908",
+        "G1762",
+        "G2659",
+        "V052",
+        "V356",
+        "V389"
+      ],
+      "featured_verbs": [
+        "abhängen",
+        "entfernen",
+        "veröffentlichen",
+        "verlieren",
+        "bewegen"
+      ]
+    },
+    {
+      "day": 48,
+      "title": "Day 048: abheben, enthalten, Operation",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-048.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 7,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        47,
+        45,
+        41,
+        34,
+        18
+      ],
+      "word_ids": [
+        "G0014",
+        "G0655",
+        "G1725",
+        "G1726",
+        "G2565",
+        "G0008",
+        "G0009",
+        "G0650",
+        "G1178",
+        "G1551",
+        "G1939",
+        "G2346",
+        "G0931",
+        "G1764",
+        "G2661",
+        "V055",
+        "V357",
+        "V390"
+      ],
+      "featured_verbs": [
+        "abheben",
+        "enthalten",
+        "operieren",
+        "vermeiden",
+        "bezeichnen"
+      ]
+    },
+    {
+      "day": 49,
+      "title": "Day 049: abschreiben, entlassen, Entlassung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-049.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 7,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        48,
+        46,
+        42,
+        35,
+        19
+      ],
+      "word_ids": [
+        "G0016",
+        "G0657",
+        "G0658",
+        "G1737",
+        "G1738",
+        "G2569",
+        "G0674",
+        "G0675",
+        "G0676",
+        "G1554",
+        "G1941",
+        "G2350",
+        "G0932",
+        "G1767",
+        "G2662",
+        "V056",
+        "V358",
+        "V393"
+      ],
+      "featured_verbs": [
+        "abschreiben",
+        "entlassen",
+        "organisieren",
+        "vermissen",
+        "biegen"
+      ]
+    },
+    {
+      "day": 50,
+      "title": "Day 050: ablehnen, entscheiden, Entscheidung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-050.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        49,
+        47,
+        43,
+        36,
+        20
+      ],
+      "word_ids": [
+        "G0018",
+        "G0659",
+        "G0660",
+        "G0661",
+        "G1747",
+        "G2571",
+        "G2572",
+        "G0682",
+        "G1182",
+        "G1556",
+        "G1944",
+        "G2353",
+        "G2354",
+        "G2355",
+        "G0936",
+        "G1770",
+        "G2667",
+        "V394"
+      ],
+      "featured_verbs": [
+        "ablehnen",
+        "entscheiden",
+        "packen",
+        "vermuten",
+        "streben"
+      ]
+    },
+    {
+      "day": 51,
+      "title": "Day 051: abmachen, entschließen, Abschluss",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-051.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        50,
+        48,
+        44,
+        37,
+        21
+      ],
+      "word_ids": [
+        "G0019",
+        "G0662",
+        "G0663",
+        "G1755",
+        "G2574",
+        "G0024",
+        "G0683",
+        "G0684",
+        "G1187",
+        "G1557",
+        "G1945",
+        "G2356",
+        "G0043",
+        "G0945",
+        "G1771",
+        "G2668",
+        "G2669",
+        "V395"
+      ],
+      "featured_verbs": [
+        "abmachen",
+        "entschließen",
+        "parken",
+        "verpacken",
+        "strecken"
+      ]
+    },
+    {
+      "day": 52,
+      "title": "Day 052: abnehmen, entsorgen, Abschnitt",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-052.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        51,
+        49,
+        45,
+        38,
+        22
+      ],
+      "word_ids": [
+        "G0020",
+        "G0666",
+        "G1760",
+        "G2575",
+        "G0025",
+        "G0648",
+        "G0710",
+        "G1188",
+        "G1558",
+        "G1946",
+        "G2359",
+        "G0047",
+        "G0958",
+        "G1773",
+        "G2670",
+        "V061",
+        "V362",
+        "V396"
+      ],
+      "featured_verbs": [
+        "abnehmen",
+        "entsorgen",
+        "passen",
+        "verpassen",
+        "blasen"
+      ]
+    },
+    {
+      "day": 53,
+      "title": "Day 053: abonnieren, entstehen, Abonnement",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-053.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        52,
+        50,
+        46,
+        39,
+        23
+      ],
+      "word_ids": [
+        "G0021",
+        "G0022",
+        "G0668",
+        "G1761",
+        "G2576",
+        "G0027",
+        "G0715",
+        "G1191",
+        "G1559",
+        "G1947",
+        "G2361",
+        "G2362",
+        "G0049",
+        "G0961",
+        "G1774",
+        "G2671",
+        "V063",
+        "V398"
+      ],
+      "featured_verbs": [
+        "abonnieren",
+        "entstehen",
+        "passieren",
+        "verpflegen",
+        "blicken"
+      ]
+    },
+    {
+      "day": 54,
+      "title": "Day 054: absagen, enttäuschen, Enttäuschung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-054.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        53,
+        51,
+        47,
+        40,
+        24
+      ],
+      "word_ids": [
+        "G0023",
+        "G0669",
+        "G0670",
+        "G1783",
+        "G1784",
+        "G2578",
+        "G0736",
+        "G1192",
+        "G1560",
+        "G1949",
+        "G2367",
+        "G0050",
+        "G0962",
+        "G1800",
+        "G2678",
+        "G2679",
+        "V069",
+        "V401"
+      ],
+      "featured_verbs": [
+        "absagen",
+        "enttäuschen",
+        "pflanzen",
+        "verraten",
+        "brauen"
+      ]
+    },
+    {
+      "day": 55,
+      "title": "Day 055: abstimmen, entwickeln, Entwicklung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-055.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        54,
+        52,
+        48,
+        41,
+        25
+      ],
+      "word_ids": [
+        "G0029",
+        "G0672",
+        "G0673",
+        "G1787",
+        "G1788",
+        "G2579",
+        "G0737",
+        "G1205",
+        "G1564",
+        "G1950",
+        "G2368",
+        "G0051",
+        "G0963",
+        "G1807",
+        "G2692",
+        "V070",
+        "V365",
+        "V402"
+      ],
+      "featured_verbs": [
+        "abstimmen",
+        "entwickeln",
+        "pflegen",
+        "verreisen",
+        "brausen"
+      ]
+    },
+    {
+      "day": 56,
+      "title": "Day 056: abwaschen, ereignen, Ereignis",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-056.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        55,
+        53,
+        49,
+        42,
+        26
+      ],
+      "word_ids": [
+        "G0033",
+        "G0677",
+        "G0678",
+        "G1828",
+        "G2582",
+        "G0039",
+        "G0742",
+        "G1213",
+        "G1565",
+        "G1951",
+        "G2369",
+        "G0055",
+        "G0056",
+        "G0967",
+        "G1810",
+        "G2694",
+        "V074",
+        "V406"
+      ],
+      "featured_verbs": [
+        "abwaschen",
+        "ereignen",
+        "probieren",
+        "versäumen",
+        "brüllen"
+      ]
+    },
+    {
+      "day": 57,
+      "title": "Day 057: achten, erfahren, Erfahrung",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-057.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        56,
+        54,
+        50,
+        43,
+        27
+      ],
+      "word_ids": [
+        "G0035",
+        "G0036",
+        "G0679",
+        "G0680",
+        "G1829",
+        "G2583",
+        "G0743",
+        "G1216",
+        "G1568",
+        "G1952",
+        "G2373",
+        "G2374",
+        "G0062",
+        "G0063",
+        "G0973",
+        "G1817",
+        "G2695",
+        "V407"
+      ],
+      "featured_verbs": [
+        "achten",
+        "erfahren",
+        "probieren",
+        "verschieben",
+        "toben"
+      ]
+    },
+    {
+      "day": 58,
+      "title": "Day 058: akzeptieren, erfinden, Produkt",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-058.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        57,
+        55,
+        51,
+        44,
+        28
+      ],
+      "word_ids": [
+        "G0044",
+        "G0681",
+        "G1831",
+        "G1832",
+        "G1833",
+        "G2585",
+        "G0746",
+        "G1225",
+        "G1570",
+        "G1953",
+        "G2375",
+        "G2376",
+        "G0067",
+        "G0975",
+        "G1818",
+        "G1819",
+        "G2698",
+        "V408"
+      ],
+      "featured_verbs": [
+        "akzeptieren",
+        "erfinden",
+        "produzieren",
+        "verschreiben",
+        "töten"
+      ]
+    },
+    {
+      "day": 59,
+      "title": "Day 059: amüsieren, erfordern, Protest",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-059.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 9,
+        "verbs": 6,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        58,
+        56,
+        52,
+        45,
+        29
+      ],
+      "word_ids": [
+        "G0066",
+        "G0686",
+        "G1841",
+        "G1842",
+        "G2586",
+        "G0046",
+        "G0747",
+        "G0748",
+        "G0749",
+        "G1575",
+        "G1958",
+        "G2382",
+        "G2383",
+        "G0977",
+        "G1825",
+        "G2700",
+        "V079",
+        "V410"
+      ],
+      "featured_verbs": [
+        "amüsieren",
+        "erfordern",
+        "protestieren",
+        "verschwinden",
+        "decken"
+      ]
+    },
+    {
+      "day": 60,
+      "title": "Day 060: analysieren, erfüllen, Alltag",
+      "phase": "Month 2: Core Communication & Daily Life (B1 Bridge)",
+      "file": "days/day-060.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 6,
+        "verbs": 7,
+        "other": 5,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        59,
+        57,
+        53,
+        46,
+        30
+      ],
+      "word_ids": [
+        "G0068",
+        "G0687",
+        "G1851",
+        "G2587",
+        "G0052",
+        "G0053",
+        "G0750",
+        "G1228",
+        "G1577",
+        "G1959",
+        "G2395",
+        "G0076",
+        "G0982",
+        "G1826",
+        "G2703",
+        "V081",
+        "V367",
+        "V417"
+      ],
+      "featured_verbs": [
+        "analysieren",
+        "erfüllen",
+        "putzen",
+        "versichern",
+        "dichten"
+      ]
+    },
+    {
+      "day": 61,
+      "title": "Day 061: ändern, ergänzen, Änderung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-061.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        60,
+        58,
+        54,
+        47,
+        31
+      ],
+      "word_ids": [
+        "G0074",
+        "G0075",
+        "G0688",
+        "G1866",
+        "G2591",
+        "G0054",
+        "G0760",
+        "G1231",
+        "G1580",
+        "G1960",
+        "G2402",
+        "G0084",
+        "G0992",
+        "G1827",
+        "G2707",
+        "V084",
+        "V369",
+        "V418"
+      ],
+      "featured_verbs": [
+        "ändern",
+        "ergänzen",
+        "rasieren",
+        "versprechen",
+        "dringen"
+      ]
+    },
+    {
+      "day": 62,
+      "title": "Day 062: anerkennen, erhalten, Rat",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-062.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        61,
+        59,
+        55,
+        48,
+        32
+      ],
+      "word_ids": [
+        "G0077",
+        "G0690",
+        "G1867",
+        "G1868",
+        "G1869",
+        "G1870",
+        "G0761",
+        "G1232",
+        "G1591",
+        "G1966",
+        "G2403",
+        "G0116",
+        "G0995",
+        "G0996",
+        "G1840",
+        "G2712",
+        "V088",
+        "V419"
+      ],
+      "featured_verbs": [
+        "anerkennen",
+        "erhalten",
+        "raten",
+        "ehren",
+        "trotzen"
+      ]
+    },
+    {
+      "day": 63,
+      "title": "Day 063: angeben, erhöhen, Angabe",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-063.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        62,
+        60,
+        56,
+        49,
+        33
+      ],
+      "word_ids": [
+        "G0081",
+        "G0082",
+        "G0691",
+        "G0692",
+        "G1876",
+        "G1877",
+        "G1878",
+        "G0767",
+        "G1234",
+        "G1592",
+        "G1967",
+        "G2406",
+        "G0142",
+        "G1010",
+        "G1855",
+        "G2713",
+        "V092",
+        "V421"
+      ],
+      "featured_verbs": [
+        "angeben",
+        "erhöhen",
+        "reagieren",
+        "entbehren",
+        "üben"
+      ]
+    },
+    {
+      "day": 64,
+      "title": "Day 064: anhaben, erholen, Erholung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-064.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        63,
+        61,
+        57,
+        50,
+        34
+      ],
+      "word_ids": [
+        "G0087",
+        "G0693",
+        "G0694",
+        "G1879",
+        "G1880",
+        "G1881",
+        "G0769",
+        "G0770",
+        "G1235",
+        "G1598",
+        "G1968",
+        "G2408",
+        "G0164",
+        "G1014",
+        "G1875",
+        "G2721",
+        "V094",
+        "V423"
+      ],
+      "featured_verbs": [
+        "anhaben",
+        "erholen",
+        "realisieren",
+        "entführen",
+        "überwinden"
+      ]
+    },
+    {
+      "day": 65,
+      "title": "Day 065: ankündigen, erinnern, Erinnerung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-065.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        64,
+        62,
+        58,
+        51,
+        35
+      ],
+      "word_ids": [
+        "G0091",
+        "G0695",
+        "G0696",
+        "G1892",
+        "G1893",
+        "G2600",
+        "G2601",
+        "G0773",
+        "G1236",
+        "G1600",
+        "G1969",
+        "G2409",
+        "G0175",
+        "G1015",
+        "G1888",
+        "G2725",
+        "V095",
+        "V424"
+      ],
+      "featured_verbs": [
+        "ankündigen",
+        "erinnern",
+        "reden",
+        "vertrauen",
+        "entgegnen"
+      ]
+    },
+    {
+      "day": 66,
+      "title": "Day 066: annehmen, erkälten, Erkältung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-066.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        65,
+        63,
+        59,
+        52,
+        36
+      ],
+      "word_ids": [
+        "G0096",
+        "G0697",
+        "G0698",
+        "G0699",
+        "G1894",
+        "G2602",
+        "G2603",
+        "G2604",
+        "G1239",
+        "G1601",
+        "G1970",
+        "G2410",
+        "G0185",
+        "G1026",
+        "G1891",
+        "G2734",
+        "V097",
+        "V427"
+      ],
+      "featured_verbs": [
+        "annehmen",
+        "erkälten",
+        "reduzieren",
+        "vertreten",
+        "entkommen"
+      ]
+    },
+    {
+      "day": 67,
+      "title": "Day 067: anschaffen, erkennen, Anleitung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-067.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 6,
+        "verbs": 7,
+        "other": 5,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        66,
+        64,
+        60,
+        53,
+        37
+      ],
+      "word_ids": [
+        "G0103",
+        "G0700",
+        "G1900",
+        "G2594",
+        "G2605",
+        "G0093",
+        "G0775",
+        "G1242",
+        "G1602",
+        "G1973",
+        "G2411",
+        "G2412",
+        "G0194",
+        "G1032",
+        "G1905",
+        "G2738",
+        "V100",
+        "V428"
+      ],
+      "featured_verbs": [
+        "anschaffen",
+        "erkennen",
+        "regeln",
+        "verstecken",
+        "verurteilen"
+      ]
+    },
+    {
+      "day": 68,
+      "title": "Day 068: anschließen, erkundigen, Versuch",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-068.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 6,
+        "verbs": 8,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        67,
+        65,
+        61,
+        54,
+        38
+      ],
+      "word_ids": [
+        "G0104",
+        "G0703",
+        "G1906",
+        "G2596",
+        "G2597",
+        "G2609",
+        "G0780",
+        "G1243",
+        "G1603",
+        "G1974",
+        "G2413",
+        "G0206",
+        "G1044",
+        "G1907",
+        "G2740",
+        "V108",
+        "V371",
+        "V429"
+      ],
+      "featured_verbs": [
+        "anschließen",
+        "erkundigen",
+        "reichen",
+        "versuchen",
+        "verwechseln"
+      ]
+    },
+    {
+      "day": 69,
+      "title": "Day 069: anschnallen, erleben, Erlebnis",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-069.md",
+      "total_words": 19,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        68,
+        66,
+        62,
+        55,
+        39
+      ],
+      "word_ids": [
+        "G0106",
+        "G0706",
+        "G0707",
+        "G1912",
+        "G1913",
+        "G2610",
+        "G0787",
+        "G1244",
+        "G1605",
+        "G1976",
+        "G2431",
+        "G0208",
+        "G0209",
+        "G0210",
+        "G1068",
+        "G1911",
+        "G2748",
+        "G2749",
+        "V431"
+      ],
+      "featured_verbs": [
+        "anschnallen",
+        "erleben",
+        "reinigen",
+        "verwenden",
+        "verdrießen"
+      ]
+    },
+    {
+      "day": 70,
+      "title": "Day 070: ansehen, erledigen, Fenster",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-070.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 6,
+        "verbs": 7,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        69,
+        67,
+        63,
+        56,
+        40
+      ],
+      "word_ids": [
+        "G0107",
+        "G0708",
+        "G1918",
+        "G2598",
+        "G2611",
+        "G2612",
+        "G0788",
+        "G1245",
+        "G1606",
+        "G1607",
+        "G1608",
+        "G2435",
+        "G0211",
+        "G1069",
+        "G1921",
+        "G2760",
+        "V111",
+        "V432"
+      ],
+      "featured_verbs": [
+        "ansehen",
+        "erledigen",
+        "reiten",
+        "verteilen",
+        "verzeihen"
+      ]
+    },
+    {
+      "day": 71,
+      "title": "Day 071: ansprechen, erleichtern, Anwalt",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-071.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        70,
+        68,
+        64,
+        57,
+        41
+      ],
+      "word_ids": [
+        "G0108",
+        "G0709",
+        "G1923",
+        "G2613",
+        "G0119",
+        "G0774",
+        "G0789",
+        "G1246",
+        "G1611",
+        "G1982",
+        "G2443",
+        "G0212",
+        "G1081",
+        "G1925",
+        "G1926",
+        "G2770",
+        "V113",
+        "V433"
+      ],
+      "featured_verbs": [
+        "ansprechen",
+        "erleichtern",
+        "rennen",
+        "verzichten",
+        "ersticken"
+      ]
+    },
+    {
+      "day": 72,
+      "title": "Day 072: anstellen, ernähren, Angestellte",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-072.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        71,
+        69,
+        65,
+        58,
+        42
+      ],
+      "word_ids": [
+        "G0110",
+        "G0111",
+        "G0711",
+        "G0712",
+        "G1931",
+        "G1932",
+        "G0790",
+        "G1250",
+        "G1612",
+        "G1983",
+        "G2449",
+        "G0218",
+        "G1083",
+        "G1943",
+        "G2771",
+        "V114",
+        "V372",
+        "V435"
+      ],
+      "featured_verbs": [
+        "anstellen",
+        "ernähren",
+        "reservieren",
+        "erwägen",
+        "sprießen"
+      ]
+    },
+    {
+      "day": 73,
+      "title": "Day 073: anstrengen, eröffnen, Eröffnung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-073.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 6,
+        "verbs": 6,
+        "other": 6,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        72,
+        70,
+        66,
+        59,
+        43
+      ],
+      "word_ids": [
+        "G0112",
+        "G0113",
+        "G0716",
+        "G0717",
+        "G1936",
+        "G2640",
+        "G0796",
+        "G1251",
+        "G1613",
+        "G1614",
+        "G1615",
+        "G2450",
+        "G0276",
+        "G1084",
+        "G1948",
+        "G2783",
+        "V115",
+        "V437"
+      ],
+      "featured_verbs": [
+        "anstrengen",
+        "eröffnen",
+        "retten",
+        "vorhaben",
+        "erwähnen"
+      ]
+    },
+    {
+      "day": 74,
+      "title": "Day 074: anwenden, erreichen, Rufnummer",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-074.md",
+      "total_words": 19,
+      "counts": {
+        "nouns": 11,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        73,
+        71,
+        67,
+        60,
+        44
+      ],
+      "word_ids": [
+        "G0115",
+        "G0718",
+        "G1961",
+        "G1962",
+        "G2643",
+        "G0127",
+        "G0797",
+        "G1252",
+        "G1616",
+        "G1997",
+        "G2453",
+        "G0277",
+        "G1085",
+        "G1086",
+        "G1087",
+        "G1954",
+        "G1955",
+        "G1956",
+        "G1957"
+      ],
+      "featured_verbs": [
+        "anwenden",
+        "erreichen",
+        "rufen",
+        "vorkommen"
+      ]
+    },
+    {
+      "day": 75,
+      "title": "Day 075: ärgern, erschrecken, Ärger",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-075.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        74,
+        72,
+        68,
+        61,
+        45
+      ],
+      "word_ids": [
+        "G0139",
+        "G0140",
+        "G0141",
+        "G0720",
+        "G1980",
+        "G2645",
+        "G0811",
+        "G1257",
+        "G1617",
+        "G2002",
+        "G2459",
+        "G2460",
+        "G2461",
+        "G1096",
+        "G1965",
+        "G2816",
+        "V128",
+        "V440"
+      ],
+      "featured_verbs": [
+        "ärgern",
+        "erschrecken",
+        "sammeln",
+        "vorlesen",
+        "fluchen"
+      ]
+    },
+    {
+      "day": 76,
+      "title": "Day 076: atmen, ersetzen, Atem",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-076.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        75,
+        73,
+        69,
+        62,
+        46
+      ],
+      "word_ids": [
+        "G0148",
+        "G0149",
+        "G0721",
+        "G0722",
+        "G1990",
+        "G1991",
+        "G1992",
+        "G0816",
+        "G1259",
+        "G1619",
+        "G2003",
+        "G2468",
+        "G0283",
+        "G1099",
+        "G1981",
+        "G2829",
+        "V131",
+        "V441"
+      ],
+      "featured_verbs": [
+        "atmen",
+        "ersetzen",
+        "schaden",
+        "fressen*",
+        "verklagen"
+      ]
+    },
+    {
+      "day": 77,
+      "title": "Day 077: auffallen, erstellen, Vorbereitung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-077.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        76,
+        74,
+        70,
+        63,
+        47
+      ],
+      "word_ids": [
+        "G0153",
+        "G0725",
+        "G1993",
+        "G2635",
+        "G2636",
+        "G2663",
+        "G0144",
+        "G0819",
+        "G1260",
+        "G1623",
+        "G2007",
+        "G2472",
+        "G0293",
+        "G1102",
+        "G1984",
+        "G2841",
+        "V132",
+        "V442"
+      ],
+      "featured_verbs": [
+        "auffallen",
+        "erstellen",
+        "schaffen",
+        "vorbereiten",
+        "wachsen"
+      ]
+    },
+    {
+      "day": 78,
+      "title": "Day 078: auffordern, erwarten, Aufforderung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-078.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        77,
+        75,
+        71,
+        64,
+        48
+      ],
+      "word_ids": [
+        "G0154",
+        "G0155",
+        "G0728",
+        "G1998",
+        "G2665",
+        "G2666",
+        "G0145",
+        "G0821",
+        "G1261",
+        "G1626",
+        "G2010",
+        "G2474",
+        "G0295",
+        "G1112",
+        "G1113",
+        "G1986",
+        "G2842",
+        "V443"
+      ],
+      "featured_verbs": [
+        "auffordern",
+        "erwarten",
+        "schätzen",
+        "wählen",
+        "verkommen"
+      ]
+    },
+    {
+      "day": 79,
+      "title": "Day 079: aufführen, erziehen, Erziehung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-079.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        78,
+        76,
+        72,
+        65,
+        49
+      ],
+      "word_ids": [
+        "G0156",
+        "G0731",
+        "G0732",
+        "G1999",
+        "G2000",
+        "G2001",
+        "G0147",
+        "G0823",
+        "G1262",
+        "G1628",
+        "G2015",
+        "G2475",
+        "G0305",
+        "G1116",
+        "G1987",
+        "G2844",
+        "V139",
+        "V446"
+      ],
+      "featured_verbs": [
+        "aufführen",
+        "erziehen",
+        "schauen",
+        "gähnen",
+        "vermehren"
+      ]
+    },
+    {
+      "day": 80,
+      "title": "Day 080: aufgeben, fallen, Scheidung",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-080.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        79,
+        77,
+        73,
+        66,
+        50
+      ],
+      "word_ids": [
+        "G0158",
+        "G0762",
+        "G2004",
+        "G2005",
+        "G2006",
+        "G2689",
+        "G0152",
+        "G0831",
+        "G1268",
+        "G1629",
+        "G2019",
+        "G2020",
+        "G0312",
+        "G1125",
+        "G1126",
+        "G1989",
+        "G2845",
+        "V447"
+      ],
+      "featured_verbs": [
+        "aufgeben",
+        "fallen",
+        "scheiden lassen",
+        "wechseln",
+        "vernichten"
+      ]
+    },
+    {
+      "day": 81,
+      "title": "Day 081: aufhalten, fangen, Vorschlag",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-081.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        80,
+        78,
+        74,
+        67,
+        51
+      ],
+      "word_ids": [
+        "G0159",
+        "G0768",
+        "G2009",
+        "G2648",
+        "G2649",
+        "G2690",
+        "G2691",
+        "G0832",
+        "G1269",
+        "G1631",
+        "G2023",
+        "G2482",
+        "G0317",
+        "G1128",
+        "G1996",
+        "G2857",
+        "V141",
+        "V449"
+      ],
+      "featured_verbs": [
+        "aufhalten",
+        "fangen",
+        "schenken",
+        "vorschlagen",
+        "wecken"
+      ]
+    },
+    {
+      "day": 82,
+      "title": "Day 082: aufheben, fassen, Augenblick",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-082.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 6,
+        "verbs": 7,
+        "other": 5,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        81,
+        79,
+        75,
+        68,
+        52
+      ],
+      "word_ids": [
+        "G0160",
+        "G0776",
+        "G2012",
+        "G2680",
+        "G2696",
+        "G0178",
+        "G0836",
+        "G1272",
+        "G1632",
+        "G2029",
+        "G2485",
+        "G0318",
+        "G1130",
+        "G2013",
+        "G2806",
+        "G2863",
+        "V144",
+        "V450"
+      ],
+      "featured_verbs": [
+        "aufheben",
+        "fassen",
+        "schieben",
+        "warnen",
+        "wehtun"
+      ]
+    },
+    {
+      "day": 83,
+      "title": "Day 083: aufladen, faulenzen, Auftrag",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-083.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        82,
+        80,
+        76,
+        69,
+        53
+      ],
+      "word_ids": [
+        "G0162",
+        "G0779",
+        "G2014",
+        "G2699",
+        "G0171",
+        "G0180",
+        "G0181",
+        "G0837",
+        "G1273",
+        "G1633",
+        "G2034",
+        "G2035",
+        "G0326",
+        "G1134",
+        "G2024",
+        "G2867",
+        "V148",
+        "V451"
+      ],
+      "featured_verbs": [
+        "aufladen",
+        "faulenzen",
+        "schießen",
+        "weigern",
+        "geliebt werden"
+      ]
+    },
+    {
+      "day": 84,
+      "title": "Day 084: auflösen, festhalten, Ausfahrt",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-084.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        83,
+        81,
+        77,
+        70,
+        54
+      ],
+      "word_ids": [
+        "G0163",
+        "G0798",
+        "G2017",
+        "G2702",
+        "G0186",
+        "G0838",
+        "G1181",
+        "G1274",
+        "G1634",
+        "G2037",
+        "G2502",
+        "G0334",
+        "G1137",
+        "G2027",
+        "G2868",
+        "V149",
+        "V374",
+        "V452"
+      ],
+      "featured_verbs": [
+        "auflösen",
+        "festhalten",
+        "schimpfen",
+        "weinen",
+        "gelingen*"
+      ]
+    },
+    {
+      "day": 85,
+      "title": "Day 085: aufnehmen, festlegen, Aufnahme",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-085.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        84,
+        82,
+        78,
+        71,
+        55
+      ],
+      "word_ids": [
+        "G0165",
+        "G0166",
+        "G0799",
+        "G2021",
+        "G2710",
+        "G0190",
+        "G0846",
+        "G1275",
+        "G1635",
+        "G2041",
+        "G2505",
+        "G0340",
+        "G0341",
+        "G1143",
+        "G2028",
+        "G2869",
+        "V151",
+        "V455"
+      ],
+      "featured_verbs": [
+        "aufnehmen",
+        "festlegen",
+        "schlagen",
+        "wenden",
+        "genesen"
+      ]
+    },
+    {
+      "day": 86,
+      "title": "Day 086: aufpassen, festsetzen, Aushilfe",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-086.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 8,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        85,
+        83,
+        79,
+        72,
+        56
+      ],
+      "word_ids": [
+        "G0167",
+        "G0801",
+        "G2036",
+        "G2717",
+        "G0195",
+        "G0848",
+        "G1226",
+        "G1281",
+        "G1640",
+        "G2045",
+        "G2506",
+        "G0350",
+        "G1150",
+        "G2032",
+        "V003",
+        "V152",
+        "V375",
+        "V457"
+      ],
+      "featured_verbs": [
+        "aufpassen",
+        "festsetzen",
+        "schminken",
+        "werfen",
+        "ächzen"
+      ]
+    },
+    {
+      "day": 87,
+      "title": "Day 087: aufräumen, feststehen, Schmutz",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-087.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        86,
+        84,
+        80,
+        73,
+        57
+      ],
+      "word_ids": [
+        "G0168",
+        "G0802",
+        "G2038",
+        "G2039",
+        "G2040",
+        "G2727",
+        "G0200",
+        "G0849",
+        "G1282",
+        "G1645",
+        "G2046",
+        "G2509",
+        "G0362",
+        "G1158",
+        "G2042",
+        "V154",
+        "V376",
+        "V459"
+      ],
+      "featured_verbs": [
+        "aufräumen",
+        "feststehen",
+        "verschmutzen",
+        "wetten",
+        "geraten"
+      ]
+    },
+    {
+      "day": 88,
+      "title": "Day 088: aufregen, feststellen, Aussicht",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-088.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 8,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        87,
+        85,
+        81,
+        74,
+        58
+      ],
+      "word_ids": [
+        "G0169",
+        "G0803",
+        "G2043",
+        "G2732",
+        "G0213",
+        "G0850",
+        "G1283",
+        "G1648",
+        "G1977",
+        "G2047",
+        "G2516",
+        "G0365",
+        "G1168",
+        "G2074",
+        "V012",
+        "V155",
+        "V438",
+        "V460"
+      ],
+      "featured_verbs": [
+        "aufregen",
+        "feststellen",
+        "schneiden",
+        "widersprechen",
+        "aufmachen"
+      ]
+    },
+    {
+      "day": 89,
+      "title": "Day 089: auftreten, finanzieren, Auftritt",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-089.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 6,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        88,
+        86,
+        82,
+        75,
+        59
+      ],
+      "word_ids": [
+        "G0172",
+        "G0173",
+        "G0813",
+        "G0814",
+        "G2056",
+        "G2737",
+        "G0227",
+        "G0853",
+        "G1290",
+        "G1650",
+        "G1651",
+        "G2526",
+        "G0387",
+        "G1170",
+        "G2080",
+        "V158",
+        "V464"
+      ],
+      "featured_verbs": [
+        "auftreten",
+        "finanzieren",
+        "schreien",
+        "wiegen",
+        "gießen"
+      ]
+    },
+    {
+      "day": 90,
+      "title": "Day 090: aufwachen, fliehen, Flucht",
+      "phase": "Month 3: Work, Society & Active Verb Mastery",
+      "file": "days/day-090.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        89,
+        87,
+        83,
+        76,
+        60
+      ],
+      "word_ids": [
+        "G0174",
+        "G0827",
+        "G0828",
+        "G2071",
+        "G2745",
+        "G0241",
+        "G0875",
+        "G1291",
+        "G1655",
+        "G2057",
+        "G2058",
+        "G2059",
+        "G0388",
+        "G1175",
+        "G2081",
+        "G2082",
+        "V159",
+        "V466"
+      ],
+      "featured_verbs": [
+        "aufwachen",
+        "fliehen",
+        "schütteln",
+        "winken",
+        "glänzen"
+      ]
+    },
+    {
+      "day": 91,
+      "title": "Day 091: ausdrucken, fließen, Ausdruck",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-091.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        90,
+        88,
+        84,
+        77,
+        61
+      ],
+      "word_ids": [
+        "G0182",
+        "G0183",
+        "G0184",
+        "G0829",
+        "G0830",
+        "G2746",
+        "G2747",
+        "G0878",
+        "G0879",
+        "G1660",
+        "G2060",
+        "G2534",
+        "G0393",
+        "G1176",
+        "G2097",
+        "V161",
+        "V468"
+      ],
+      "featured_verbs": [
+        "ausdrucken",
+        "fließen",
+        "wirken",
+        "gleichen",
+        "währen"
+      ]
+    },
+    {
+      "day": 92,
+      "title": "Day 092: ausfallen, folgen, Folge",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-092.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        91,
+        89,
+        85,
+        78,
+        62
+      ],
+      "word_ids": [
+        "G0187",
+        "G0839",
+        "G0840",
+        "G0841",
+        "G2077",
+        "G2779",
+        "G0246",
+        "G0880",
+        "G1299",
+        "G1300",
+        "G2062",
+        "G2063",
+        "G2064",
+        "G2065",
+        "G1183",
+        "G2098",
+        "G2099",
+        "V469"
+      ],
+      "featured_verbs": [
+        "ausfallen",
+        "folgen",
+        "schweigen",
+        "wundern",
+        "walten"
+      ]
+    },
+    {
+      "day": 93,
+      "title": "Day 093: ausgeben, fordern, Forderung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-093.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 9,
+        "verbs": 6,
+        "other": 3,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        92,
+        90,
+        86,
+        79,
+        63
+      ],
+      "word_ids": [
+        "G0192",
+        "G0842",
+        "G0843",
+        "G2085",
+        "G2780",
+        "G2781",
+        "G0247",
+        "G0883",
+        "G1304",
+        "G1664",
+        "G2069",
+        "G2551",
+        "G2552",
+        "G1184",
+        "G1185",
+        "G1186",
+        "V163",
+        "V470"
+      ],
+      "featured_verbs": [
+        "ausgeben",
+        "fordern",
+        "schwitzen",
+        "wünschen",
+        "glimmen*"
+      ]
+    },
+    {
+      "day": 94,
+      "title": "Day 094: ausgehen, fördern, Förderung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-094.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        93,
+        91,
+        87,
+        80,
+        64
+      ],
+      "word_ids": [
+        "G0193",
+        "G0844",
+        "G0845",
+        "G2107",
+        "G2108",
+        "G2109",
+        "G0248",
+        "G0891",
+        "G1306",
+        "G1666",
+        "G2070",
+        "G2553",
+        "G0402",
+        "G1189",
+        "G2102",
+        "V164",
+        "V476"
+      ],
+      "featured_verbs": [
+        "ausgehen",
+        "fördern",
+        "senden",
+        "glotzen",
+        "wehren*"
+      ]
+    },
+    {
+      "day": 95,
+      "title": "Day 095: ausreichen, fortsetzen, Fortsetzung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-095.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        94,
+        92,
+        88,
+        81,
+        65
+      ],
+      "word_ids": [
+        "G0201",
+        "G0202",
+        "G0851",
+        "G0852",
+        "G2117",
+        "G2795",
+        "G2796",
+        "G0894",
+        "G1309",
+        "G1670",
+        "G2075",
+        "G2570",
+        "G0447",
+        "G1195",
+        "G1196",
+        "G2103",
+        "V165",
+        "V477"
+      ],
+      "featured_verbs": [
+        "ausreichen",
+        "fortsetzen",
+        "setzen",
+        "zeichnen",
+        "glühen"
+      ]
+    },
+    {
+      "day": 96,
+      "title": "Day 096: ausrichten, fressen, Schutz",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-096.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 7,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        95,
+        93,
+        89,
+        82,
+        66
+      ],
+      "word_ids": [
+        "G0203",
+        "G0869",
+        "G2072",
+        "G2073",
+        "G2120",
+        "G2797",
+        "G0252",
+        "G0904",
+        "G1310",
+        "G1671",
+        "G2076",
+        "G2581",
+        "G0459",
+        "G1197",
+        "G1198",
+        "G2111",
+        "V166",
+        "V478"
+      ],
+      "featured_verbs": [
+        "ausrichten",
+        "fressen",
+        "schützen",
+        "sichern",
+        "zeigen"
+      ]
+    },
+    {
+      "day": 97,
+      "title": "Day 097: ausruhen, frieren, Sieg",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-097.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 10,
+        "verbs": 6,
+        "other": 2,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        96,
+        94,
+        90,
+        83,
+        67
+      ],
+      "word_ids": [
+        "G0204",
+        "G0876",
+        "G2122",
+        "G2123",
+        "G2124",
+        "G2805",
+        "G0253",
+        "G0905",
+        "G1311",
+        "G1688",
+        "G2091",
+        "G2588",
+        "G2589",
+        "G1203",
+        "G2118",
+        "G2119",
+        "V168",
+        "V480"
+      ],
+      "featured_verbs": [
+        "ausruhen",
+        "frieren",
+        "siegen",
+        "zelten",
+        "grollen"
+      ]
+    },
+    {
+      "day": 98,
+      "title": "Day 098: ausschließen, fühlen, Batterie",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-098.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 6,
+        "verbs": 7,
+        "other": 4,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        97,
+        95,
+        91,
+        84,
+        68
+      ],
+      "word_ids": [
+        "G0205",
+        "G0889",
+        "G2125",
+        "G2789",
+        "G2808",
+        "G0255",
+        "G0906",
+        "G1312",
+        "G1691",
+        "G2095",
+        "G2590",
+        "G0468",
+        "G1206",
+        "G2101",
+        "G2121",
+        "V175",
+        "V482"
+      ],
+      "featured_verbs": [
+        "ausschließen",
+        "fühlen",
+        "siezen",
+        "zählen",
+        "zerstören"
+      ]
+    },
+    {
+      "day": 99,
+      "title": "Day 099: aussprechen, führen, Aussprache",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-099.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        98,
+        96,
+        92,
+        85,
+        69
+      ],
+      "word_ids": [
+        "G0214",
+        "G0215",
+        "G0890",
+        "G2126",
+        "G2814",
+        "G0260",
+        "G0909",
+        "G1313",
+        "G1693",
+        "G2096",
+        "G2599",
+        "G0469",
+        "G1207",
+        "G1208",
+        "G1209",
+        "G2136",
+        "V177",
+        "V485"
+      ],
+      "featured_verbs": [
+        "aussprechen",
+        "führen",
+        "singen",
+        "ziehen",
+        "hauen"
+      ]
+    },
+    {
+      "day": 100,
+      "title": "Day 100: ausstellen, funktionieren, Ausstellung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-100.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        99,
+        97,
+        93,
+        86,
+        70
+      ],
+      "word_ids": [
+        "G0216",
+        "G0217",
+        "G0895",
+        "G2127",
+        "G2827",
+        "G0267",
+        "G0912",
+        "G1320",
+        "G1705",
+        "G2104",
+        "G2606",
+        "G0470",
+        "G1214",
+        "G1215",
+        "G2138",
+        "V183",
+        "V486"
+      ],
+      "featured_verbs": [
+        "ausstellen",
+        "funktionieren",
+        "sinken",
+        "zubereiten",
+        "hetzen"
+      ]
+    },
+    {
+      "day": 101,
+      "title": "Day 101: auswählen, fürchten, Auswahl",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-101.md",
+      "total_words": 18,
+      "counts": {
+        "nouns": 8,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        100,
+        98,
+        94,
+        87,
+        71
+      ],
+      "word_ids": [
+        "G0219",
+        "G0220",
+        "G0898",
+        "G2153",
+        "G2154",
+        "G2836",
+        "G0271",
+        "G0914",
+        "G1323",
+        "G1708",
+        "G2105",
+        "G2614",
+        "G0471",
+        "G1217",
+        "G1218",
+        "G1219",
+        "V186",
+        "V493"
+      ],
+      "featured_verbs": [
+        "auswählen",
+        "fürchten",
+        "sorgen",
+        "zugehen",
+        "hüpfen"
+      ]
+    },
+    {
+      "day": 102,
+      "title": "Day 102: basteln, füttern, Zuhörer",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-102.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        101,
+        99,
+        95,
+        88,
+        72
+      ],
+      "word_ids": [
+        "G0254",
+        "G0903",
+        "G2164",
+        "G2165",
+        "G2838",
+        "G2839",
+        "G0272",
+        "G0918",
+        "G1324",
+        "G1718",
+        "G2106",
+        "G2617",
+        "G0472",
+        "G1220",
+        "G2142",
+        "V188",
+        "V495"
+      ],
+      "featured_verbs": [
+        "basteln",
+        "füttern",
+        "sparen",
+        "zuhören",
+        "interpretieren"
+      ]
+    },
+    {
+      "day": 103,
+      "title": "Day 103: bauen, garantieren, Bau",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-103.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        102,
+        100,
+        96,
+        89,
+        73
+      ],
+      "word_ids": [
+        "G0257",
+        "G0258",
+        "G0259",
+        "G0910",
+        "G0911",
+        "G2843",
+        "G0291",
+        "G0920",
+        "G1325",
+        "G1722",
+        "G2110",
+        "G2619",
+        "G0474",
+        "G1221",
+        "G2144",
+        "V190"
+      ],
+      "featured_verbs": [
+        "bauen",
+        "garantieren",
+        "zumachen",
+        "kauen"
+      ]
+    },
+    {
+      "day": 104,
+      "title": "Day 104: beachten, geboren werden, Spaziergang",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-104.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        103,
+        101,
+        97,
+        90,
+        74
+      ],
+      "word_ids": [
+        "G0262",
+        "G0923",
+        "G2169",
+        "G2170",
+        "G2171",
+        "G2848",
+        "G0298",
+        "G0921",
+        "G1326",
+        "G1724",
+        "G2112",
+        "G2620",
+        "G0475",
+        "G1222",
+        "G2145",
+        "V192"
+      ],
+      "featured_verbs": [
+        "beachten",
+        "geboren werden",
+        "spazieren gehen",
+        "speichern",
+        "zunehmen"
+      ]
+    },
+    {
+      "day": 105,
+      "title": "Day 105: beantragen, gebrauchen, Ballett",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-105.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        104,
+        102,
+        98,
+        91,
+        75
+      ],
+      "word_ids": [
+        "G0264",
+        "G0924",
+        "G2194",
+        "G2849",
+        "G0242",
+        "G0303",
+        "G0922",
+        "G1327",
+        "G1727",
+        "G2113",
+        "G2621",
+        "G0484",
+        "G1224",
+        "G2141",
+        "G2147",
+        "G2148",
+        "V196"
+      ],
+      "featured_verbs": [
+        "beantragen",
+        "gebrauchen",
+        "springen",
+        "zurechtkommen",
+        "klatschen"
+      ]
+    },
+    {
+      "day": 106,
+      "title": "Day 106: beantworten, gelingen, Bar",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-106.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        105,
+        103,
+        99,
+        92,
+        76
+      ],
+      "word_ids": [
+        "G0265",
+        "G0956",
+        "G2196",
+        "G2852",
+        "G0249",
+        "G0310",
+        "G0925",
+        "G1328",
+        "G1729",
+        "G2114",
+        "G2622",
+        "G0490",
+        "G1237",
+        "G1238",
+        "G2149",
+        "V200"
+      ],
+      "featured_verbs": [
+        "beantworten",
+        "gelingen",
+        "spülen",
+        "zusagen",
+        "kneifen"
+      ]
+    },
+    {
+      "day": 107,
+      "title": "Day 107: bedanken, gelten, Zuschauer",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-107.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        106,
+        104,
+        100,
+        93,
+        77
+      ],
+      "word_ids": [
+        "G0266",
+        "G0957",
+        "G2198",
+        "G2858",
+        "G2859",
+        "G0316",
+        "G0926",
+        "G1330",
+        "G1730",
+        "G2115",
+        "G2632",
+        "G0497",
+        "G1266",
+        "G2152",
+        "V014",
+        "V201"
+      ],
+      "featured_verbs": [
+        "bedanken",
+        "gelten",
+        "spüren",
+        "zuschauen",
+        "auskommen"
+      ]
+    },
+    {
+      "day": 108,
+      "title": "Day 108: bedienen, genehmigen, Zustimmung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-108.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        107,
+        105,
+        101,
+        94,
+        78
+      ],
+      "word_ids": [
+        "G0270",
+        "G0964",
+        "G2203",
+        "G2864",
+        "G2865",
+        "G0319",
+        "G0929",
+        "G1333",
+        "G1732",
+        "G2116",
+        "G2638",
+        "G0498",
+        "G1288",
+        "G2157",
+        "V020",
+        "V206"
+      ],
+      "featured_verbs": [
+        "bedienen",
+        "genehmigen",
+        "stammen",
+        "zustimmen",
+        "beben"
+      ]
+    },
+    {
+      "day": 109,
+      "title": "Day 109: beeilen, genießen, Start",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-109.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 5,
+        "verbs": 5,
+        "other": 6,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        108,
+        106,
+        102,
+        95,
+        79
+      ],
+      "word_ids": [
+        "G0273",
+        "G0966",
+        "G2208",
+        "G2209",
+        "G2871",
+        "G0330",
+        "G0331",
+        "G0332",
+        "G1339",
+        "G1733",
+        "G2128",
+        "G2129",
+        "G2130",
+        "G1307",
+        "G2158",
+        "V207"
+      ],
+      "featured_verbs": [
+        "beeilen",
+        "genießen",
+        "starten",
+        "zweifeln",
+        "krächzen"
+      ]
+    },
+    {
+      "day": 110,
+      "title": "Day 110: beenden, genügen, Besserung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-110.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 6,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        109,
+        107,
+        103,
+        96,
+        80
+      ],
+      "word_ids": [
+        "G0274",
+        "G0968",
+        "G2214",
+        "G2874",
+        "G0345",
+        "G0930",
+        "G0933",
+        "G0934",
+        "G1344",
+        "G1345",
+        "G2131",
+        "G2650",
+        "G0502",
+        "G1308",
+        "G2159",
+        "V208"
+      ],
+      "featured_verbs": [
+        "beenden",
+        "genügen",
+        "stattfinden",
+        "zwingen",
+        "kratzen"
+      ]
+    },
+    {
+      "day": 111,
+      "title": "Day 111: befinden, geschehen, Abbildung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-111.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        110,
+        108,
+        104,
+        97,
+        81
+      ],
+      "word_ids": [
+        "G0275",
+        "G0979",
+        "G2217",
+        "G0003",
+        "G0355",
+        "G0937",
+        "G1293",
+        "G1347",
+        "G1744",
+        "G2134",
+        "G2655",
+        "G0506",
+        "G1318",
+        "G2160",
+        "V024",
+        "V209"
+      ],
+      "featured_verbs": [
+        "befinden",
+        "geschehen",
+        "staubsaugen",
+        "beeindrucken",
+        "kriechen"
+      ]
+    },
+    {
+      "day": 112,
+      "title": "Day 112: begegnen, gewöhnen, Abenteuer",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-112.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        111,
+        109,
+        105,
+        98,
+        82
+      ],
+      "word_ids": [
+        "G0278",
+        "G1005",
+        "G2218",
+        "G0004",
+        "G0359",
+        "G0360",
+        "G0938",
+        "G1353",
+        "G1746",
+        "G2137",
+        "G2656",
+        "G0507",
+        "G1321",
+        "G2161",
+        "V026",
+        "V211"
+      ],
+      "featured_verbs": [
+        "begegnen",
+        "gewöhnen",
+        "stechen",
+        "befehlen",
+        "kühlen"
+      ]
+    },
+    {
+      "day": 113,
+      "title": "Day 113: begleiten, greifen, Abgase",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-113.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        112,
+        110,
+        106,
+        99,
+        83
+      ],
+      "word_ids": [
+        "G0282",
+        "G1033",
+        "G2219",
+        "G0010",
+        "G0364",
+        "G0941",
+        "G1354",
+        "G1355",
+        "G1748",
+        "G2155",
+        "G2657",
+        "G0513",
+        "G1322",
+        "G2163",
+        "V028",
+        "V212"
+      ],
+      "featured_verbs": [
+        "begleiten",
+        "greifen",
+        "stecken",
+        "befreien",
+        "kürzen"
+      ]
+    },
+    {
+      "day": 114,
+      "title": "Day 114: begründen, grillieren, Begründung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-114.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        113,
+        111,
+        107,
+        100,
+        84
+      ],
+      "word_ids": [
+        "G0284",
+        "G0285",
+        "G1036",
+        "G1037",
+        "G2224",
+        "G0372",
+        "G0942",
+        "G1356",
+        "G1749",
+        "G2156",
+        "G2660",
+        "G0516",
+        "G1341",
+        "G1342",
+        "G1343",
+        "G2176",
+        "V216"
+      ],
+      "featured_verbs": [
+        "begründen",
+        "grillieren",
+        "stehlen",
+        "laden"
+      ]
+    },
+    {
+      "day": 115,
+      "title": "Day 115: begrüßen, gründen, Abitur (D)→A",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-115.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        114,
+        112,
+        108,
+        101,
+        85
+      ],
+      "word_ids": [
+        "G0286",
+        "G1042",
+        "G2225",
+        "G0017",
+        "G0374",
+        "G0943",
+        "G1357",
+        "G1663",
+        "G1751",
+        "G2162",
+        "G2664",
+        "G0522",
+        "G1346",
+        "G2183",
+        "V034",
+        "V220"
+      ],
+      "featured_verbs": [
+        "begrüßen",
+        "gründen",
+        "steigen",
+        "bejahen",
+        "lauschen"
+      ]
+    },
+    {
+      "day": 116,
+      "title": "Day 116: behalten, gucken, Abteilung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-116.md",
+      "total_words": 19,
+      "counts": {
+        "nouns": 13,
+        "verbs": 3,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        115,
+        113,
+        109,
+        102,
+        86
+      ],
+      "word_ids": [
+        "G0287",
+        "G1049",
+        "G2231",
+        "G0030",
+        "G0375",
+        "G0944",
+        "G1363",
+        "G1364",
+        "G1365",
+        "G1753",
+        "G2166",
+        "G2672",
+        "G0527",
+        "G0528",
+        "G1358",
+        "G1359",
+        "G1360",
+        "G1361",
+        "G1362"
+      ],
+      "featured_verbs": [
+        "behalten",
+        "gucken",
+        "sterben"
+      ]
+    },
+    {
+      "day": 117,
+      "title": "Day 117: behandeln, hageln, Abwart",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-117.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        116,
+        114,
+        110,
+        103,
+        87
+      ],
+      "word_ids": [
+        "G0288",
+        "G1058",
+        "G2243",
+        "G0031",
+        "G0379",
+        "G0380",
+        "G0946",
+        "G1367",
+        "G1368",
+        "G1754",
+        "G2174",
+        "G2175",
+        "G0536",
+        "G1366",
+        "G2207",
+        "V224"
+      ],
+      "featured_verbs": [
+        "behandeln",
+        "hageln",
+        "stimmen",
+        "lehren"
+      ]
+    },
+    {
+      "day": 118,
+      "title": "Day 118: behaupten, handeln, Handel",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-118.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        117,
+        115,
+        111,
+        104,
+        88
+      ],
+      "word_ids": [
+        "G0289",
+        "G1076",
+        "G1077",
+        "G1078",
+        "G2245",
+        "G0382",
+        "G0383",
+        "G0384",
+        "G1369",
+        "G1759",
+        "G2177",
+        "G2677",
+        "G0537",
+        "G1374",
+        "G2213",
+        "V229"
+      ],
+      "featured_verbs": [
+        "behaupten",
+        "handeln",
+        "stinken",
+        "leuchten"
+      ]
+    },
+    {
+      "day": 119,
+      "title": "Day 119: behindern, hängen, Aktion",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-119.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        118,
+        116,
+        112,
+        105,
+        89
+      ],
+      "word_ids": [
+        "G0290",
+        "G1080",
+        "G2250",
+        "G0040",
+        "G0394",
+        "G0947",
+        "G0948",
+        "G0951",
+        "G1370",
+        "G1371",
+        "G2193",
+        "G2693",
+        "G0540",
+        "G1394",
+        "G2223",
+        "V230"
+      ],
+      "featured_verbs": [
+        "behindern",
+        "hängen",
+        "stoppen",
+        "lichten"
+      ]
+    },
+    {
+      "day": 120,
+      "title": "Day 120: beißen, hassen, Störung",
+      "phase": "Month 4: Abstract Concepts, Media & Argumentation",
+      "file": "days/day-120.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        119,
+        117,
+        113,
+        106,
+        90
+      ],
+      "word_ids": [
+        "G0297",
+        "G1082",
+        "G2251",
+        "G2252",
+        "G0405",
+        "G0953",
+        "G1372",
+        "G1739",
+        "G1740",
+        "G1766",
+        "G2195",
+        "G2715",
+        "G0545",
+        "G1399",
+        "G2226",
+        "V235"
+      ],
+      "featured_verbs": [
+        "beißen",
+        "hassen",
+        "stören",
+        "locken"
+      ]
+    },
+    {
+      "day": 121,
+      "title": "Day 121: bekannt geben, heben, Alarm",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-121.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 10,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        120,
+        118,
+        114,
+        107,
+        91
+      ],
+      "word_ids": [
+        "G0301",
+        "G1094",
+        "G2253",
+        "G0045",
+        "G0408",
+        "G0954",
+        "G1375",
+        "G1763",
+        "G1768",
+        "G2197",
+        "G2718",
+        "G2719",
+        "G2720",
+        "G0546",
+        "G1419",
+        "G2238",
+        "V239"
+      ],
+      "featured_verbs": [
+        "bekannt geben",
+        "heben",
+        "stoßen",
+        "lutschen"
+      ]
+    },
+    {
+      "day": 122,
+      "title": "Day 122: beleidigen, heizen, Heizung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-122.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        121,
+        119,
+        115,
+        108,
+        92
+      ],
+      "word_ids": [
+        "G0304",
+        "G1104",
+        "G1105",
+        "G2262",
+        "G2263",
+        "G0410",
+        "G0955",
+        "G1376",
+        "G1769",
+        "G2199",
+        "G2722",
+        "G2723",
+        "G2724",
+        "G0547",
+        "G1420",
+        "G2249",
+        "V241"
+      ],
+      "featured_verbs": [
+        "beleidigen",
+        "heizen",
+        "streiken",
+        "mahlen"
+      ]
+    },
+    {
+      "day": 123,
+      "title": "Day 123: bemerken, herstellen, Hersteller",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-123.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        122,
+        120,
+        116,
+        109,
+        93
+      ],
+      "word_ids": [
+        "G0306",
+        "G1119",
+        "G1120",
+        "G2264",
+        "G2265",
+        "G0411",
+        "G0959",
+        "G1392",
+        "G1393",
+        "G1772",
+        "G2205",
+        "G2726",
+        "G0549",
+        "G1431",
+        "G2266",
+        "V243"
+      ],
+      "featured_verbs": [
+        "bemerken",
+        "herstellen",
+        "streiten",
+        "meiden"
+      ]
+    },
+    {
+      "day": 124,
+      "title": "Day 124: bemühen, hinterlassen, Botschaft",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-124.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        123,
+        121,
+        117,
+        110,
+        94
+      ],
+      "word_ids": [
+        "G0307",
+        "G1132",
+        "G1133",
+        "G2282",
+        "G0412",
+        "G0965",
+        "G1395",
+        "G1396",
+        "G1775",
+        "G2206",
+        "G2730",
+        "G0559",
+        "G1438",
+        "G2204",
+        "G2279",
+        "V250"
+      ],
+      "featured_verbs": [
+        "bemühen",
+        "hinterlassen",
+        "stürzen",
+        "nagen"
+      ]
+    },
+    {
+      "day": 125,
+      "title": "Day 125: benötigen, hinweisen, Hinweise",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-125.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        124,
+        122,
+        118,
+        111,
+        95
+      ],
+      "word_ids": [
+        "G0308",
+        "G1135",
+        "G1136",
+        "G2302",
+        "G2303",
+        "G0426",
+        "G0972",
+        "G1397",
+        "G1776",
+        "G1777",
+        "G1778",
+        "G2739",
+        "G0560",
+        "G1482",
+        "G2288",
+        "V251"
+      ],
+      "featured_verbs": [
+        "benötigen",
+        "hinweisen",
+        "tanken",
+        "nähren"
+      ]
+    },
+    {
+      "day": 126,
+      "title": "Day 126: beobachten, hochladen, Ampel",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-126.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        125,
+        123,
+        119,
+        112,
+        96
+      ],
+      "word_ids": [
+        "G0311",
+        "G1142",
+        "G2320",
+        "G0064",
+        "G0427",
+        "G0974",
+        "G1401",
+        "G1779",
+        "G1988",
+        "G2211",
+        "G2212",
+        "G2750",
+        "G0561",
+        "G1487",
+        "G2291",
+        "V252"
+      ],
+      "featured_verbs": [
+        "beobachten",
+        "hochladen",
+        "tauschen",
+        "naschen"
+      ]
+    },
+    {
+      "day": 127,
+      "title": "Day 127: beraten, hoffen, Beratung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-127.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        126,
+        124,
+        120,
+        113,
+        97
+      ],
+      "word_ids": [
+        "G0313",
+        "G0314",
+        "G1147",
+        "G1148",
+        "G1149",
+        "G0428",
+        "G0981",
+        "G1402",
+        "G1780",
+        "G2215",
+        "G2751",
+        "G0563",
+        "G1501",
+        "G2293",
+        "V035",
+        "V253"
+      ],
+      "featured_verbs": [
+        "beraten",
+        "hoffen",
+        "bekehren",
+        "necken"
+      ]
+    },
+    {
+      "day": 128,
+      "title": "Day 128: berechnen, hupen, Teilnahme",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-128.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        127,
+        125,
+        121,
+        114,
+        98
+      ],
+      "word_ids": [
+        "G0315",
+        "G1163",
+        "G2330",
+        "G2331",
+        "G2332",
+        "G0429",
+        "G0983",
+        "G1403",
+        "G1781",
+        "G2216",
+        "G2754",
+        "G0568",
+        "G1504",
+        "G2318",
+        "V037",
+        "V256"
+      ],
+      "featured_verbs": [
+        "berechnen",
+        "hupen",
+        "teilnehmen",
+        "beleben",
+        "nicken"
+      ]
+    },
+    {
+      "day": 129,
+      "title": "Day 129: berichten, husten, Bericht",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-129.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        128,
+        126,
+        122,
+        115,
+        99
+      ],
+      "word_ids": [
+        "G0320",
+        "G0321",
+        "G1164",
+        "G1165",
+        "G2377",
+        "G0431",
+        "G0984",
+        "G1407",
+        "G1782",
+        "G2220",
+        "G2755",
+        "G0572",
+        "G1509",
+        "G2319",
+        "V039",
+        "V259"
+      ],
+      "featured_verbs": [
+        "berichten",
+        "husten",
+        "tragen",
+        "bellen",
+        "pachten"
+      ]
+    },
+    {
+      "day": 130,
+      "title": "Day 130: beruhigen, installieren, Trainer",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-130.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        129,
+        127,
+        123,
+        116,
+        100
+      ],
+      "word_ids": [
+        "G0325",
+        "G1190",
+        "G2357",
+        "G2378",
+        "G2379",
+        "G2380",
+        "G2381",
+        "G0985",
+        "G1408",
+        "G1785",
+        "G2221",
+        "G2756",
+        "G0573",
+        "G1510",
+        "G2348",
+        "G2349",
+        "V263"
+      ],
+      "featured_verbs": [
+        "beruhigen",
+        "installieren",
+        "tippen",
+        "trainieren",
+        "pfeifen"
+      ]
+    },
+    {
+      "day": 131,
+      "title": "Day 131: beschädigen, integrieren, Integration",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-131.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        130,
+        128,
+        124,
+        117,
+        101
+      ],
+      "word_ids": [
+        "G0327",
+        "G1193",
+        "G1194",
+        "G2384",
+        "G2385",
+        "G2386",
+        "G0437",
+        "G0986",
+        "G0987",
+        "G1786",
+        "G2227",
+        "G2766",
+        "G2767",
+        "G0575",
+        "G1528",
+        "G2352",
+        "V265"
+      ],
+      "featured_verbs": [
+        "beschädigen",
+        "integrieren",
+        "träumen",
+        "plagen"
+      ]
+    },
+    {
+      "day": 132,
+      "title": "Day 132: beschäftigen, interessieren, Beschäftigung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-132.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 3,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        131,
+        129,
+        125,
+        118,
+        102
+      ],
+      "word_ids": [
+        "G0328",
+        "G0329",
+        "G1199",
+        "G1200",
+        "G1201",
+        "G1202",
+        "G0438",
+        "G0989",
+        "G1412",
+        "G1789",
+        "G2230",
+        "G2768",
+        "G0576",
+        "G1540",
+        "G2364",
+        "V266"
+      ],
+      "featured_verbs": [
+        "beschäftigen",
+        "interessieren",
+        "preisen"
+      ]
+    },
+    {
+      "day": 133,
+      "title": "Day 133: beschließen, irren, Trennung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-133.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        132,
+        130,
+        126,
+        119,
+        103
+      ],
+      "word_ids": [
+        "G0333",
+        "G1210",
+        "G2390",
+        "G2391",
+        "G2392",
+        "G2393",
+        "G0444",
+        "G0990",
+        "G1423",
+        "G1790",
+        "G2232",
+        "G2775",
+        "G0586",
+        "G1553",
+        "G2365",
+        "V268"
+      ],
+      "featured_verbs": [
+        "beschließen",
+        "irren",
+        "treiben",
+        "trennen",
+        "quälen"
+      ]
+    },
+    {
+      "day": 134,
+      "title": "Day 134: beschreiben, kämpfen, Beschreibung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-134.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        133,
+        131,
+        127,
+        120,
+        104
+      ],
+      "word_ids": [
+        "G0335",
+        "G0336",
+        "G1240",
+        "G1241",
+        "G2396",
+        "G0445",
+        "G0991",
+        "G1425",
+        "G1791",
+        "G2233",
+        "G2782",
+        "G0588",
+        "G1567",
+        "G2372",
+        "V040",
+        "V269"
+      ],
+      "featured_verbs": [
+        "beschreiben",
+        "kämpfen",
+        "treten",
+        "bergen",
+        "quellen"
+      ]
+    },
+    {
+      "day": 135,
+      "title": "Day 135: beschweren, klagen, Amt",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-135.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        134,
+        132,
+        128,
+        121,
+        105
+      ],
+      "word_ids": [
+        "G0337",
+        "G1284",
+        "G2401",
+        "G0065",
+        "G0435",
+        "G0446",
+        "G0998",
+        "G1427",
+        "G1792",
+        "G2234",
+        "G2784",
+        "G2785",
+        "G2786",
+        "G0599",
+        "G1569",
+        "G2387",
+        "V270"
+      ],
+      "featured_verbs": [
+        "beschweren",
+        "klagen",
+        "trocknen",
+        "rächen"
+      ]
+    },
+    {
+      "day": 136,
+      "title": "Day 136: besetzen, klappen, Angehörige",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-136.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        135,
+        133,
+        129,
+        122,
+        106
+      ],
+      "word_ids": [
+        "G0338",
+        "G1285",
+        "G2418",
+        "G0083",
+        "G0448",
+        "G0999",
+        "G1409",
+        "G1428",
+        "G1793",
+        "G2235",
+        "G2790",
+        "G2791",
+        "G0600",
+        "G1571",
+        "G2397",
+        "V273"
+      ],
+      "featured_verbs": [
+        "besetzen",
+        "klappen",
+        "überfahren",
+        "räumen"
+      ]
+    },
+    {
+      "day": 137,
+      "title": "Day 137: besorgen, klären, Angst",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-137.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        136,
+        134,
+        130,
+        123,
+        107
+      ],
+      "word_ids": [
+        "G0342",
+        "G1287",
+        "G2420",
+        "G0085",
+        "G0086",
+        "G0449",
+        "G1003",
+        "G1430",
+        "G1794",
+        "G2236",
+        "G2237",
+        "G2792",
+        "G0613",
+        "G1573",
+        "G2400",
+        "V274"
+      ],
+      "featured_verbs": [
+        "besorgen",
+        "klären",
+        "überholen",
+        "rauschen"
+      ]
+    },
+    {
+      "day": 138,
+      "title": "Day 138: besprechen, kleben, Besprechung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-138.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        137,
+        135,
+        131,
+        124,
+        108
+      ],
+      "word_ids": [
+        "G0343",
+        "G0344",
+        "G1292",
+        "G2421",
+        "G0450",
+        "G1004",
+        "G1436",
+        "G1798",
+        "G2051",
+        "G2052",
+        "G2239",
+        "G2793",
+        "G2794",
+        "G0615",
+        "G1576",
+        "G2404",
+        "V277"
+      ],
+      "featured_verbs": [
+        "besprechen",
+        "kleben",
+        "überlegen",
+        "reiben"
+      ]
+    },
+    {
+      "day": 139,
+      "title": "Day 139: bestätigen, klettern, Bestätigung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-139.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 6,
+        "verbs": 4,
+        "other": 6,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        138,
+        136,
+        132,
+        125,
+        109
+      ],
+      "word_ids": [
+        "G0346",
+        "G0347",
+        "G1296",
+        "G2425",
+        "G0451",
+        "G0452",
+        "G1006",
+        "G1007",
+        "G1008",
+        "G1801",
+        "G1802",
+        "G1803",
+        "G0623",
+        "G1581",
+        "G2405",
+        "V281"
+      ],
+      "featured_verbs": [
+        "bestätigen",
+        "klettern",
+        "übernehmen",
+        "reißen"
+      ]
+    },
+    {
+      "day": 140,
+      "title": "Day 140: bestehen, klicken, Klick",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-140.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 11,
+        "verbs": 3,
+        "other": 3,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        139,
+        137,
+        133,
+        126,
+        110
+      ],
+      "word_ids": [
+        "G0348",
+        "G1297",
+        "G1298",
+        "G2426",
+        "G0456",
+        "G1009",
+        "G1440",
+        "G1441",
+        "G1443",
+        "G1808",
+        "G2242",
+        "G2802",
+        "G0627",
+        "G0628",
+        "G0629",
+        "G2414",
+        "G2415"
+      ],
+      "featured_verbs": [
+        "bestehen",
+        "klicken",
+        "überprüfen"
+      ]
+    },
+    {
+      "day": 141,
+      "title": "Day 141: bestrafen, klingeln, Klingel",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-141.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        140,
+        138,
+        134,
+        127,
+        111
+      ],
+      "word_ids": [
+        "G0351",
+        "G1301",
+        "G1302",
+        "G2427",
+        "G0457",
+        "G1011",
+        "G1012",
+        "G1455",
+        "G1809",
+        "G2244",
+        "G2804",
+        "G0630",
+        "G1582",
+        "G1583",
+        "G2417",
+        "V286"
+      ],
+      "featured_verbs": [
+        "bestrafen",
+        "klingeln",
+        "überqueren",
+        "richten"
+      ]
+    },
+    {
+      "day": 142,
+      "title": "Day 142: beteiligen, klingen, Überraschung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-142.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 11,
+        "verbs": 4,
+        "other": 2,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        141,
+        139,
+        135,
+        128,
+        112
+      ],
+      "word_ids": [
+        "G0354",
+        "G1303",
+        "G2428",
+        "G2429",
+        "G0460",
+        "G1013",
+        "G1462",
+        "G1814",
+        "G2210",
+        "G2248",
+        "G2807",
+        "G0634",
+        "G1587",
+        "G1588",
+        "G1589",
+        "G1590",
+        "V288"
+      ],
+      "featured_verbs": [
+        "beteiligen",
+        "klingen",
+        "überraschen",
+        "ringen"
+      ]
+    },
+    {
+      "day": 143,
+      "title": "Day 143: betreuen, klopfen, Betreuer",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-143.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        142,
+        140,
+        136,
+        129,
+        113
+      ],
+      "word_ids": [
+        "G0356",
+        "G0357",
+        "G0358",
+        "G1305",
+        "G2430",
+        "G0461",
+        "G1025",
+        "G1472",
+        "G1824",
+        "G2254",
+        "G2255",
+        "G2256",
+        "G0635",
+        "G0636",
+        "G0637",
+        "G2422",
+        "V289"
+      ],
+      "featured_verbs": [
+        "betreuen",
+        "klopfen",
+        "überreden",
+        "rinnen"
+      ]
+    },
+    {
+      "day": 144,
+      "title": "Day 144: betrügen, konsumieren, Konsum",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-144.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        143,
+        141,
+        137,
+        130,
+        114
+      ],
+      "word_ids": [
+        "G0361",
+        "G1331",
+        "G1332",
+        "G2432",
+        "G2433",
+        "G2434",
+        "G0462",
+        "G1027",
+        "G1473",
+        "G1834",
+        "G2257",
+        "G2810",
+        "G0647",
+        "G1620",
+        "G2440",
+        "V290"
+      ],
+      "featured_verbs": [
+        "betrügen",
+        "konsumieren",
+        "übersetzen",
+        "rollen"
+      ]
+    },
+    {
+      "day": 145,
+      "title": "Day 145: bewegen, kontrollieren, Bewegung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-145.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        144,
+        142,
+        138,
+        131,
+        115
+      ],
+      "word_ids": [
+        "G0366",
+        "G0367",
+        "G1336",
+        "G1337",
+        "G2436",
+        "G0463",
+        "G1028",
+        "G1474",
+        "G1835",
+        "G1836",
+        "G2260",
+        "G2811",
+        "G0649",
+        "G1624",
+        "G2441",
+        "V291"
+      ],
+      "featured_verbs": [
+        "bewegen",
+        "kontrollieren",
+        "überübertreiben",
+        "rösten"
+      ]
+    },
+    {
+      "day": 146,
+      "title": "Day 146: beweisen, konzentrieren, Beweis",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-146.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        145,
+        143,
+        139,
+        132,
+        116
+      ],
+      "word_ids": [
+        "G0368",
+        "G0369",
+        "G1338",
+        "G2439",
+        "G0464",
+        "G1029",
+        "G1477",
+        "G1837",
+        "G2240",
+        "G2241",
+        "G2261",
+        "G2812",
+        "G0654",
+        "G1627",
+        "G2442",
+        "V292"
+      ],
+      "featured_verbs": [
+        "beweisen",
+        "konzentrieren",
+        "überzeugen",
+        "rücken"
+      ]
+    },
+    {
+      "day": 147,
+      "title": "Day 147: bewerben, korrigieren, Bewerbung",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-147.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        146,
+        144,
+        140,
+        133,
+        117
+      ],
+      "word_ids": [
+        "G0370",
+        "G0371",
+        "G1348",
+        "G2446",
+        "G0467",
+        "G1031",
+        "G1478",
+        "G1838",
+        "G2267",
+        "G2481",
+        "G2813",
+        "G0656",
+        "G1593",
+        "G1636",
+        "G1637",
+        "G2447",
+        "V294"
+      ],
+      "featured_verbs": [
+        "bewerben",
+        "korrigieren",
+        "umarmen",
+        "ruhen"
+      ]
+    },
+    {
+      "day": 148,
+      "title": "Day 148: bieten, kritisieren, Kritik",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-148.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        147,
+        145,
+        141,
+        134,
+        118
+      ],
+      "word_ids": [
+        "G0377",
+        "G1377",
+        "G1378",
+        "G1379",
+        "G2448",
+        "G0485",
+        "G1034",
+        "G1479",
+        "G1843",
+        "G2268",
+        "G2815",
+        "G0667",
+        "G1644",
+        "G2419",
+        "G2452",
+        "V295"
+      ],
+      "featured_verbs": [
+        "bieten",
+        "kritisieren",
+        "umdrehen",
+        "rühmen"
+      ]
+    },
+    {
+      "day": 149,
+      "title": "Day 149: blitzen, kündigen, Blitz",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-149.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        148,
+        146,
+        142,
+        135,
+        119
+      ],
+      "word_ids": [
+        "G0399",
+        "G0400",
+        "G1390",
+        "G1391",
+        "G2451",
+        "G0487",
+        "G1038",
+        "G1481",
+        "G1846",
+        "G2269",
+        "G2819",
+        "G0671",
+        "G1646",
+        "G2454",
+        "V042",
+        "V296"
+      ],
+      "featured_verbs": [
+        "blitzen",
+        "kündigen",
+        "umgehen",
+        "bersten",
+        "rühren"
+      ]
+    },
+    {
+      "day": 150,
+      "title": "Day 150: blühen, küssen, Anlage",
+      "phase": "Month 5: Nuance, Precision & Extended Word Families",
+      "file": "days/day-150.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        149,
+        147,
+        143,
+        136,
+        120
+      ],
+      "word_ids": [
+        "G0403",
+        "G1400",
+        "G2456",
+        "G0092",
+        "G0491",
+        "G1043",
+        "G1483",
+        "G1847",
+        "G2270",
+        "G2500",
+        "G2820",
+        "G0685",
+        "G1647",
+        "G2455",
+        "V044",
+        "V297"
+      ],
+      "featured_verbs": [
+        "blühen",
+        "küssen",
+        "umsteigen",
+        "beschuldigen",
+        "rüsten"
+      ]
+    },
+    {
+      "day": 151,
+      "title": "Day 151: bluten, lächeln, Blut",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-151.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        150,
+        148,
+        144,
+        137,
+        121
+      ],
+      "word_ids": [
+        "G0406",
+        "G0407",
+        "G1404",
+        "G2457",
+        "G2458",
+        "G0495",
+        "G1045",
+        "G1484",
+        "G1850",
+        "G2271",
+        "G2821",
+        "G0713",
+        "G0714",
+        "G1649",
+        "G2465",
+        "V299"
+      ],
+      "featured_verbs": [
+        "bluten",
+        "lächeln",
+        "umtauschen",
+        "saufen"
+      ]
+    },
+    {
+      "day": 152,
+      "title": "Day 152: braten, landen, Braten",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-152.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        151,
+        149,
+        145,
+        138,
+        122
+      ],
+      "word_ids": [
+        "G0414",
+        "G0415",
+        "G1413",
+        "G1414",
+        "G2478",
+        "G0499",
+        "G1053",
+        "G1492",
+        "G1852",
+        "G2276",
+        "G2822",
+        "G0719",
+        "G1652",
+        "G1653",
+        "G2466",
+        "V300"
+      ],
+      "featured_verbs": [
+        "braten",
+        "landen",
+        "unterbrechen",
+        "saugen"
+      ]
+    },
+    {
+      "day": 153,
+      "title": "Day 153: brechen, langweilen, Langeweile",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-153.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        152,
+        150,
+        146,
+        139,
+        123
+      ],
+      "word_ids": [
+        "G0417",
+        "G1421",
+        "G1422",
+        "G2479",
+        "G2480",
+        "G0501",
+        "G1056",
+        "G1495",
+        "G1853",
+        "G2277",
+        "G2824",
+        "G0723",
+        "G1654",
+        "G2469",
+        "V045",
+        "V301"
+      ],
+      "featured_verbs": [
+        "brechen",
+        "langweilen",
+        "unterhalten",
+        "besitzen",
+        "säumen"
+      ]
+    },
+    {
+      "day": 154,
+      "title": "Day 154: bremsen, lassen, Bremse",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-154.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        153,
+        151,
+        147,
+        140,
+        124
+      ],
+      "word_ids": [
+        "G0420",
+        "G0421",
+        "G1424",
+        "G2483",
+        "G0503",
+        "G1057",
+        "G1499",
+        "G1854",
+        "G2278",
+        "G2529",
+        "G2530",
+        "G2825",
+        "G0724",
+        "G1656",
+        "G2470",
+        "V307"
+      ],
+      "featured_verbs": [
+        "bremsen",
+        "lassen",
+        "unterlassen",
+        "schäumen"
+      ]
+    },
+    {
+      "day": 155,
+      "title": "Day 155: brennen, leid tun, Annonce",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-155.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        154,
+        152,
+        148,
+        141,
+        125
+      ],
+      "word_ids": [
+        "G0422",
+        "G1445",
+        "G2484",
+        "G0097",
+        "G0504",
+        "G1063",
+        "G1500",
+        "G1856",
+        "G2281",
+        "G2546",
+        "G2828",
+        "G0726",
+        "G1661",
+        "G2471",
+        "V058",
+        "V308"
+      ],
+      "featured_verbs": [
+        "brennen",
+        "leid tun",
+        "unternehmen",
+        "bilden",
+        "scheiden"
+      ]
+    },
+    {
+      "day": 156,
+      "title": "Day 156: buchen, leiden, Unterschied",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-156.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        155,
+        153,
+        149,
+        142,
+        126
+      ],
+      "word_ids": [
+        "G0441",
+        "G1446",
+        "G2489",
+        "G2490",
+        "G2491",
+        "G0505",
+        "G1067",
+        "G1502",
+        "G1857",
+        "G2284",
+        "G2285",
+        "G2286",
+        "G0738",
+        "G1662",
+        "G2473",
+        "V310"
+      ],
+      "featured_verbs": [
+        "buchen",
+        "leiden",
+        "unterscheiden",
+        "schelten"
+      ]
+    },
+    {
+      "day": 157,
+      "title": "Day 157: darstellen, leihen, Darstellung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-157.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        156,
+        154,
+        150,
+        143,
+        127
+      ],
+      "word_ids": [
+        "G0482",
+        "G0483",
+        "G1448",
+        "G2494",
+        "G0508",
+        "G1073",
+        "G1503",
+        "G1858",
+        "G2287",
+        "G2647",
+        "G2833",
+        "G2834",
+        "G0739",
+        "G1667",
+        "G2488",
+        "V312"
+      ],
+      "featured_verbs": [
+        "darstellen",
+        "leihen",
+        "unterstreichen",
+        "schichten"
+      ]
+    },
+    {
+      "day": 158,
+      "title": "Day 158: dekorieren, leisten, Leistung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-158.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        157,
+        155,
+        151,
+        144,
+        128
+      ],
+      "word_ids": [
+        "G0492",
+        "G1450",
+        "G1451",
+        "G2495",
+        "G2496",
+        "G0510",
+        "G1093",
+        "G1505",
+        "G1859",
+        "G2289",
+        "G2837",
+        "G0740",
+        "G1668",
+        "G2499",
+        "V059",
+        "V316"
+      ],
+      "featured_verbs": [
+        "dekorieren",
+        "leisten",
+        "unterstützen",
+        "binden",
+        "schlachten"
+      ]
+    },
+    {
+      "day": 159,
+      "title": "Day 159: denken, leiten, Gedanke",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-159.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 10,
+        "verbs": 3,
+        "other": 3,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        158,
+        156,
+        152,
+        145,
+        129
+      ],
+      "word_ids": [
+        "G0493",
+        "G0494",
+        "G1452",
+        "G1453",
+        "G1454",
+        "G0514",
+        "G1095",
+        "G1511",
+        "G1860",
+        "G1861",
+        "G2290",
+        "G2840",
+        "G0741",
+        "G1674",
+        "G2504",
+        "V319"
+      ],
+      "featured_verbs": [
+        "denken",
+        "leiten",
+        "schleichen"
+      ]
+    },
+    {
+      "day": 160,
+      "title": "Day 160: dienen, liefern, Lieferung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-160.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        159,
+        157,
+        153,
+        146,
+        130
+      ],
+      "word_ids": [
+        "G0509",
+        "G1469",
+        "G1470",
+        "G2503",
+        "G0515",
+        "G1097",
+        "G1514",
+        "G1862",
+        "G2292",
+        "G2673",
+        "G2846",
+        "G0744",
+        "G1675",
+        "G2508",
+        "V076",
+        "V320"
+      ],
+      "featured_verbs": [
+        "dienen",
+        "liefern",
+        "verursachen",
+        "bürsten",
+        "schleifen"
+      ]
+    },
+    {
+      "day": 161,
+      "title": "Day 161: diskutieren, loben, Diskussion",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-161.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        160,
+        158,
+        154,
+        147,
+        131
+      ],
+      "word_ids": [
+        "G0519",
+        "G0520",
+        "G1480",
+        "G2510",
+        "G2511",
+        "G2512",
+        "G0517",
+        "G1100",
+        "G1515",
+        "G1863",
+        "G2294",
+        "G2847",
+        "G0745",
+        "G1676",
+        "G2517",
+        "G2518",
+        "V321"
+      ],
+      "featured_verbs": [
+        "diskutieren",
+        "loben",
+        "verabreden",
+        "schlichten"
+      ]
+    },
+    {
+      "day": 162,
+      "title": "Day 162: donnern, lohnen, Donner",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-162.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        161,
+        159,
+        155,
+        148,
+        132
+      ],
+      "word_ids": [
+        "G0525",
+        "G0526",
+        "G1485",
+        "G2513",
+        "G2514",
+        "G0518",
+        "G1106",
+        "G1516",
+        "G1864",
+        "G2295",
+        "G2856",
+        "G0759",
+        "G1677",
+        "G2535",
+        "V077",
+        "V323"
+      ],
+      "featured_verbs": [
+        "donnern",
+        "lohnen",
+        "verabschieden",
+        "dämpfen*",
+        "schlingen"
+      ]
+    },
+    {
+      "day": 163,
+      "title": "Day 163: drehen, losfahren, Untersuchung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-163.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 6,
+        "other": 3,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        162,
+        160,
+        156,
+        149,
+        133
+      ],
+      "word_ids": [
+        "G0535",
+        "G1488",
+        "G2497",
+        "G2498",
+        "G2515",
+        "G0521",
+        "G1110",
+        "G1517",
+        "G1865",
+        "G2296",
+        "G2860",
+        "G0763",
+        "G1679",
+        "G2573",
+        "V110",
+        "V324"
+      ],
+      "featured_verbs": [
+        "drehen",
+        "losfahren",
+        "untersuchen",
+        "verändern",
+        "errichten"
+      ]
+    },
+    {
+      "day": 164,
+      "title": "Day 164: duzen, löschen, Anspruch",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-164.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        163,
+        161,
+        157,
+        150,
+        134
+      ],
+      "word_ids": [
+        "G0558",
+        "G1489",
+        "G2519",
+        "G0109",
+        "G0524",
+        "G1111",
+        "G1518",
+        "G1871",
+        "G2297",
+        "G2798",
+        "G2862",
+        "G0764",
+        "G1680",
+        "G2577",
+        "V122",
+        "V325"
+      ],
+      "featured_verbs": [
+        "duzen",
+        "löschen",
+        "verbessern",
+        "fechten",
+        "schlüpfen"
+      ]
+    },
+    {
+      "day": 165,
+      "title": "Day 165: eignen, lösen, Verbindung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-165.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 12,
+        "verbs": 3,
+        "other": 2,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        164,
+        162,
+        158,
+        151,
+        135
+      ],
+      "word_ids": [
+        "G0577",
+        "G1490",
+        "G2523",
+        "G2524",
+        "G0532",
+        "G1114",
+        "G1519",
+        "G1882",
+        "G2298",
+        "G2809",
+        "G2866",
+        "G0777",
+        "G1683",
+        "G1684",
+        "G1685",
+        "G1686",
+        "G1687"
+      ],
+      "featured_verbs": [
+        "eignen",
+        "lösen",
+        "verbinden"
+      ]
+    },
+    {
+      "day": 166,
+      "title": "Day 166: einbrechen, lügen, Einbrecher",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-166.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 9,
+        "verbs": 3,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        165,
+        163,
+        159,
+        152,
+        136
+      ],
+      "word_ids": [
+        "G0583",
+        "G0584",
+        "G0585",
+        "G1493",
+        "G1494",
+        "G0534",
+        "G1117",
+        "G1520",
+        "G1886",
+        "G1887",
+        "G2299",
+        "G2870",
+        "G0778",
+        "G1689",
+        "G2584",
+        "V328"
+      ],
+      "featured_verbs": [
+        "einbrechen",
+        "lügen",
+        "schmelzen"
+      ]
+    },
+    {
+      "day": 167,
+      "title": "Day 167: einfallen, malen, Einfall",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-167.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 4,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        166,
+        164,
+        160,
+        153,
+        137
+      ],
+      "word_ids": [
+        "G0591",
+        "G0592",
+        "G1506",
+        "G1507",
+        "G2527",
+        "G0538",
+        "G1124",
+        "G1522",
+        "G1895",
+        "G2300",
+        "G2872",
+        "G0795",
+        "G1690",
+        "G2580",
+        "G2592",
+        "G2593",
+        "V329"
+      ],
+      "featured_verbs": [
+        "einfallen",
+        "malen",
+        "verbrennen",
+        "schmerzen"
+      ]
+    },
+    {
+      "day": 168,
+      "title": "Day 168: beeinflussen, markieren, Drogerie",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-168.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        167,
+        165,
+        161,
+        154,
+        138
+      ],
+      "word_ids": [
+        "G0594",
+        "G1521",
+        "G2525",
+        "G2528",
+        "G0539",
+        "G1129",
+        "G1523",
+        "G1896",
+        "G2301",
+        "G2830",
+        "G2831",
+        "G2873",
+        "G0800",
+        "G1692",
+        "G2618",
+        "V330"
+      ],
+      "featured_verbs": [
+        "beeinflussen",
+        "markieren",
+        "verbrauchen",
+        "verbringen",
+        "schmieren"
+      ]
+    },
+    {
+      "day": 169,
+      "title": "Day 169: einfügen, meinen, Antrag",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-169.md",
+      "total_words": 17,
+      "counts": {
+        "nouns": 9,
+        "verbs": 3,
+        "other": 5,
+        "word_families": 4
+      },
+      "wortgruppen": [],
+      "review_days": [
+        168,
+        166,
+        162,
+        155,
+        139
+      ],
+      "word_ids": [
+        "G0595",
+        "G1539",
+        "G2533",
+        "G0114",
+        "G0551",
+        "G0552",
+        "G1138",
+        "G1525",
+        "G1897",
+        "G2304",
+        "G0041",
+        "G0042",
+        "G0804",
+        "G0805",
+        "G1695",
+        "G2623",
+        "G2624"
+      ],
+      "featured_verbs": [
+        "einfügen",
+        "meinen",
+        "vereinbaren"
+      ]
+    },
+    {
+      "day": 170,
+      "title": "Day 170: einführen, melden, Einführung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-170.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        169,
+        167,
+        163,
+        156,
+        140
+      ],
+      "word_ids": [
+        "G0596",
+        "G0597",
+        "G1545",
+        "G1546",
+        "G2536",
+        "G0562",
+        "G1141",
+        "G1526",
+        "G1898",
+        "G1899",
+        "G2308",
+        "G0806",
+        "G1700",
+        "G2625",
+        "V137",
+        "V333"
+      ],
+      "featured_verbs": [
+        "einführen",
+        "melden",
+        "vergessen",
+        "füllen",
+        "schneien"
+      ]
+    },
+    {
+      "day": 171,
+      "title": "Day 171: einigen, merken, Vergleich",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-171.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        170,
+        168,
+        164,
+        157,
+        141
+      ],
+      "word_ids": [
+        "G0601",
+        "G1552",
+        "G2537",
+        "G2538",
+        "G0564",
+        "G1145",
+        "G1146",
+        "G1527",
+        "G1903",
+        "G1904",
+        "G2309",
+        "G0818",
+        "G1704",
+        "G2626",
+        "V140",
+        "V334"
+      ],
+      "featured_verbs": [
+        "einigen",
+        "merken",
+        "vergleichen",
+        "gären",
+        "schnüren"
+      ]
+    },
+    {
+      "day": 172,
+      "title": "Day 172: einnehmen, messen, Einnahme",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-172.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 6,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 3
+      },
+      "wortgruppen": [],
+      "review_days": [
+        171,
+        169,
+        165,
+        158,
+        142
+      ],
+      "word_ids": [
+        "G0608",
+        "G0609",
+        "G1555",
+        "G2539",
+        "G2540",
+        "G2541",
+        "G0566",
+        "G0567",
+        "G1529",
+        "G1908",
+        "G2310",
+        "G0824",
+        "G1706",
+        "G2628",
+        "V162",
+        "V335"
+      ],
+      "featured_verbs": [
+        "einnehmen",
+        "messen",
+        "vergnügen",
+        "gleiten",
+        "schöpfen"
+      ]
+    },
+    {
+      "day": 173,
+      "title": "Day 173: einpacken, mischen, Anzug",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-173.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        172,
+        170,
+        166,
+        159,
+        143
+      ],
+      "word_ids": [
+        "G0610",
+        "G1572",
+        "G2542",
+        "G0123",
+        "G0582",
+        "G1152",
+        "G1153",
+        "G1530",
+        "G1909",
+        "G2311",
+        "G0073",
+        "G0825",
+        "G1709",
+        "G2631",
+        "V222",
+        "V338"
+      ],
+      "featured_verbs": [
+        "einpacken",
+        "mischen",
+        "vergrößern",
+        "lecken",
+        "schreiten"
+      ]
+    },
+    {
+      "day": 174,
+      "title": "Day 174: einrichten, mitteilen, Einrichtung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-174.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        173,
+        171,
+        167,
+        160,
+        144
+      ],
+      "word_ids": [
+        "G0611",
+        "G0612",
+        "G1579",
+        "G2543",
+        "G0587",
+        "G1156",
+        "G1531",
+        "G1910",
+        "G2312",
+        "G0032",
+        "G0279",
+        "G0862",
+        "G1710",
+        "G1711",
+        "G2633",
+        "V339"
+      ],
+      "featured_verbs": [
+        "einrichten",
+        "mitteilen",
+        "verhaften",
+        "schwanken"
+      ]
+    },
+    {
+      "day": 175,
+      "title": "Day 175: einschalten, nachdenken, Verhalten",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-175.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 8,
+        "verbs": 5,
+        "other": 3,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        174,
+        172,
+        168,
+        161,
+        145
+      ],
+      "word_ids": [
+        "G0614",
+        "G1625",
+        "G2544",
+        "G2545",
+        "G0590",
+        "G1159",
+        "G1532",
+        "G1919",
+        "G2313",
+        "G2314",
+        "G2315",
+        "G0867",
+        "G1713",
+        "G2634",
+        "V283",
+        "V340"
+      ],
+      "featured_verbs": [
+        "einschalten",
+        "nachdenken",
+        "verhalten",
+        "reizen",
+        "schwänzen"
+      ]
+    },
+    {
+      "day": 176,
+      "title": "Day 176: einsetzen, nachschlagen, Apotheke",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-176.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 6,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        175,
+        173,
+        169,
+        162,
+        146
+      ],
+      "word_ids": [
+        "G0617",
+        "G1630",
+        "G2554",
+        "G0126",
+        "G0593",
+        "G1160",
+        "G1534",
+        "G1920",
+        "G2316",
+        "G2317",
+        "G0398",
+        "G0877",
+        "G1714",
+        "G2637",
+        "V327",
+        "V341"
+      ],
+      "featured_verbs": [
+        "einsetzen",
+        "nachschlagen",
+        "verlangen",
+        "schmeißen",
+        "schwärzen"
+      ]
+    },
+    {
+      "day": 177,
+      "title": "Day 177: einstellen, nähen, Aprikose",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-177.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 4,
+        "other": 5,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        176,
+        174,
+        170,
+        163,
+        147
+      ],
+      "word_ids": [
+        "G0619",
+        "G1638",
+        "G2555",
+        "G0129",
+        "G0604",
+        "G1166",
+        "G1537",
+        "G1922",
+        "G2321",
+        "G2322",
+        "G2323",
+        "G0881",
+        "G0882",
+        "G1719",
+        "G2639",
+        "V342"
+      ],
+      "featured_verbs": [
+        "einstellen",
+        "nähen",
+        "verlängern",
+        "schwatzen"
+      ]
+    },
+    {
+      "day": 178,
+      "title": "Day 178: eintragen, nähern, Architekt",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-178.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 6,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 0
+      },
+      "wortgruppen": [],
+      "review_days": [
+        177,
+        175,
+        171,
+        164,
+        148
+      ],
+      "word_ids": [
+        "G0620",
+        "G1639",
+        "G2556",
+        "G0138",
+        "G0616",
+        "G1167",
+        "G1538",
+        "G1924",
+        "G2335",
+        "G0034",
+        "G0401",
+        "G0884",
+        "G1728",
+        "G2641",
+        "V331",
+        "V343"
+      ],
+      "featured_verbs": [
+        "eintragen",
+        "nähern",
+        "verlassen",
+        "schmollen",
+        "schweben"
+      ]
+    },
+    {
+      "day": 179,
+      "title": "Day 179: einzahlen, nennen, Einzahlung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-179.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 7,
+        "verbs": 5,
+        "other": 4,
+        "word_families": 2
+      },
+      "wortgruppen": [],
+      "review_days": [
+        178,
+        176,
+        172,
+        165,
+        149
+      ],
+      "word_ids": [
+        "G0625",
+        "G0626",
+        "G1659",
+        "G2557",
+        "G0624",
+        "G1169",
+        "G1541",
+        "G1929",
+        "G1930",
+        "G2336",
+        "G0466",
+        "G0885",
+        "G1731",
+        "G2642",
+        "V345",
+        "V348"
+      ],
+      "featured_verbs": [
+        "einzahlen",
+        "nennen",
+        "verlaufen",
+        "schwellen",
+        "schwingen"
+      ]
+    },
+    {
+      "day": 180,
+      "title": "Day 180: einziehen, nutzen, Verletzung",
+      "phase": "Month 6: Complete B1 Mastery & Exam Synthesis",
+      "file": "days/day-180.md",
+      "total_words": 16,
+      "counts": {
+        "nouns": 6,
+        "verbs": 5,
+        "other": 5,
+        "word_families": 1
+      },
+      "wortgruppen": [],
+      "review_days": [
+        179,
+        177,
+        173,
+        166,
+        150
+      ],
+      "word_ids": [
+        "G0631",
+        "G1697",
+        "G2558",
+        "G2559",
+        "G0632",
+        "G1171",
+        "G1544",
+        "G1933",
+        "G2337",
+        "G0038",
+        "G0500",
+        "G0897",
+        "G1745",
+        "G2644",
+        "V347",
+        "V350"
+      ],
+      "featured_verbs": [
+        "einziehen",
+        "nutzen",
+        "verletzen",
+        "schwinden",
+        "schwören"
+      ]
+    }
+  ]
+}
