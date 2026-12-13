@@ -1,3 +1,5 @@
+# Built static site output (deployed via GitHub Actions)
+_docs/
 # Local OS / editor artifacts
 .DS_Store
 Thumbs.db
@@ -6,5 +8,5 @@ Thumbs.db
 __pycache__/
 *.pyc
 .venv/
-# Keep copyrighted source PDFs out of git if placed locally
+# Keep source PDFs out of public git repo
 *.pdf
